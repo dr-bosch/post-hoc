@@ -1433,6 +1433,19 @@ html{scroll-padding-top:56px;}
   .owl-cross-label{min-width:0;}
   .part-divider{flex-wrap:wrap;}
 }
+.owl-footnote{margin-top:28px;padding-top:14px;border-top:1px solid var(--rule);font-family:'EB Garamond',serif;font-size:14px;font-style:italic;line-height:1.7;color:var(--parchment-dim);max-width:760px;}
+.owl-footnote a{color:var(--dusky-citron);text-decoration:none;border-bottom:1px solid rgba(212,192,106,.35);}
+.owl-footnote a:hover{border-bottom-color:var(--dusky-citron);}
+/* collapsible ontology section (starts collapsed) */
+.owl-fold>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:14px 18px;border:1px solid var(--rule-strong);border-radius:4px;background:var(--surface3);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dusky-citron);transition:border-color .15s,background .15s;}
+.owl-fold>summary::-webkit-details-marker{display:none;}
+.owl-fold>summary::before{content:'▸';font-size:12px;transition:transform .2s;}
+.owl-fold[open]>summary::before{transform:rotate(90deg);}
+.owl-fold>summary:hover{border-color:rgba(212,192,106,.4);background:var(--surface2);}
+.owl-fold-close,.owl-fold[open] .owl-fold-open{display:none;}
+.owl-fold[open] .owl-fold-close{display:inline;}
+.owl-fold-meta{color:var(--parchment-dim);letter-spacing:.04em;text-transform:none;font-size:10px;}
+.owl-fold[open]>summary{margin-bottom:24px;}
 </style>
 </head>
 <body>
@@ -1618,9 +1631,11 @@ html{scroll-padding-top:56px;}
     <div class="map-title">
       <a href="#site-link-map" style="color:inherit;text-decoration:none;">Site Link Map</a>
     </div>
-    <div class="map-note">dr-bosch.github.io · click nodes to navigate</div>
   </div>
-  <div class="svg-container" id="svgContainer">
+  <details class="owl-fold" id="map-fold">
+<summary><span class="owl-fold-open">Show the site link map</span><span class="owl-fold-close">Hide the site link map</span><span class="owl-fold-meta">hub · entry pages · archives · repositories · redundancy-awareness cluster</span></summary>
+<div class="map-note" style="margin-bottom:14px;">dr-bosch.github.io · click nodes to navigate</div>
+<div class="svg-container" id="svgContainer">
     <svg width="100%" viewBox="0 0 680 1020" xmlns="http://www.w3.org/2000/svg" style="font-family:'IBM Plex Mono',monospace;">
       <defs>
         <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
@@ -1844,6 +1859,7 @@ html{scroll-padding-top:56px;}
       <text x="498" y="1014" class="legend-text" dominant-baseline="central">Redundancy-awareness</text>
     </svg>
   </div>
+</details>
 </section>
 
 <!-- ─── RA CALLOUT PANEL · Bordeaux scheme ─── -->
@@ -1883,6 +1899,8 @@ html{scroll-padding-top:56px;}
 <div class="sec-label">OWL 2 Object Properties · Provenance Relations · Lúba Neamhnithe</div>
 <h2 class="sec-h2">Ontology <em>Relations</em></h2>
 <p class="sec-sub">These are not labels. They are directional mechanisms — each grounded in a named act or omission on the record. Together they encode every link in the provenance chain of the Interregnum Nullificans corpus from May 2006 to the Presidency Paradox opening 1 July 2026.</p>
+<details class="owl-fold" id="owl-fold">
+<summary><span class="owl-fold-open">Show the fifteen relations</span><span class="owl-fold-close">Hide the relations</span><span class="owl-fold-meta">6 object properties · 9 provenance relations · constitutional map</span></summary>
 <div class="owl-intro">
     The fifteen relations divide into two registers. The <strong>OWL object properties</strong> — :ignores through :amplifies — encode the primary causal chain of the Nullification Loop: what the institution did to the submission, what the loop produced, and what the campaign made of the record. The <strong>provenance relations</strong> — :derivedFrom through :noDetermination — encode the evidentiary structure that makes the causal chain legally operable: who is responsible, when they acted, what the act generated, and what its absence means. A causal chain establishes that something happened. A provenance chain establishes who must answer for it. Both are required for the remedy to run. In the axiom lines, <strong>⊑</strong> marks an OWL sub-property alignment and is used only for the PROV-O mappings; <strong>⇒</strong> marks an implication rule over instances and is used for the causal chain, where the ranges are not nested and a sub-property axiom would be unsound. The consequence predicates in those rules (:documents, :enables, :constitutes, :creates, :grounds) are not among the fifteen declared relations — six object properties and nine provenance relations. The colon prefix is this graph's own vocabulary; it is a separate layer from the statutory <strong>fsd:</strong> ontology (FSD Ontology 2026), which carries the Bill's classes such as fsd:NonDetermination and fsd:SilenceVeto.
   </div>
@@ -2161,6 +2179,7 @@ html{scroll-padding-top:56px;}
       Together, the fifteen relations cover every directional mechanism in the Lúba Neamhnithe graph: from the first submission in May 2006, through the five documented Silence Veto events, to the three active remedy tracks — High Court, European Ombudsman, and CJEU — and the Presidency Paradox opening on 1 July 2026. The petitioner throughout this record is <strong>Brøek Meinhardt</strong>. The instrument through which the duty to reason will be compelled is the <strong>Tairiscint Mheinhardt</strong>.
     </div>
 </div>
+<p class="owl-footnote">The relations above are reproduced from the <a href="https://dr-bosch.github.io/post-hoc/report.html" target="_blank" rel="noopener">Post Hoc Report</a>, which carries the Ontology Relations section in full. The OWL 2 DL formalisation of the dissemination record is at <a href="https://dr-bosch.github.io/redundancy-awareness/deontological-differences" target="_blank" rel="noopener">Deontological Differences</a>, and the linked graph at the <a href="https://dr-bosch.github.io/redundancy-awareness/semantic-map" target="_blank" rel="noopener">semantic map</a>.</p></details>
 </section>
 
 
@@ -2245,7 +2264,7 @@ html{scroll-padding-top:56px;}
 
 <!-- ─── KEYWORDS ─── -->
 <section class="keywords-section" id="keywords">
-  <div class="section-label">Canonical keyword corpus · March 2026</div>
+  <div class="section-label">Canonical keyword corpus · November 2026</div>
   <div class="keyword-blob">
     <span class="k-core">#PostHocReport</span> <span class="k-irish">#TairiscintMheinhardt</span> <span class="k-core">#MeinhardtInitiative</span> <span class="k-core">#Saisine</span> <span class="k-core">#InterregnumNullificans</span> <span class="k-core">#NullificationLoop</span> <span class="k-core">#NullificationLoops</span> <span class="k-irish">#LúbaNeamhnithe</span> <span class="k-core">#StructuralNonGovernance</span> <span class="k-core">#Evasocracy</span> <span class="k-core">#Phainocracy</span> <span class="k-irish">#Dealraitheachas</span> <span class="k-core">#JurisdictionalEvaporation</span> <span class="k-core">#AdministrativeAmnesia</span> <span class="k-mech">#ReceptionGap</span> <span class="k-mech">#SecurityPretextDoctrine</span> <span class="k-core">#PresidencyParadox</span> <span class="k-core">#McGrathDimension</span> <span class="k-legal">#FiduciaryBreach</span> <span class="k-legal">#ConstitutionalContumacy</span> <span class="k-legal">#BunreachtNaHeireann</span> <span class="k-mech">#HoopTrick</span> <span class="k-legal">#DeemedAcceptance</span> <span class="k-legal">#TortiousBureaucracy</span> <span class="k-mech">#RemitDisplacement</span> <span class="k-mech">#AcknowledgementAsClosure</span> <span class="k-mech">#DesignedForgetting</span> <span class="k-mech">#ProceduralNullification</span> <span class="k-irish">#Séachanachas</span> <span class="k-core">#Governmentality2026</span> <span class="k-legal">#RuleOfLaw</span> <span class="k-eu">#EUAccountability</span> <span class="k-eu">#EUCouncilPresidency</span> <span class="k-eu">#EuropeanOmbudsman</span> <span class="k-legal">#JudicialReview</span> <span class="k-legal">#WritOfMandamus</span> <span class="k-legal">#DualUseGoods</span> <span class="k-core">#OperationsResearch</span> <span class="k-legal">#SilenceVeto</span> <span class="k-legal">#Article41Charter</span> <span class="k-core">#RedundancyAwareness</span> <span class="k-core">#EpistemologicalAudit</span> <span class="k-core">#DeontologicalDifferences</span> <span class="k-core">#OWL2DL</span> <span class="k-mech">#OntologyOfDissemination</span>
   </div>
@@ -2356,7 +2375,25 @@ html{scroll-padding-top:56px;}
     var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('visible');io.unobserve(en.target);}});},{threshold:0,rootMargin:'0px 0px -6% 0px'});
     els.forEach(function(e){e.classList.add('reveal');io.observe(e);});
   })();
-  /* Back to top */
+  /* Open a collapsed section when a link targets it or anything inside it */
+(function(){
+  var folds=[].slice.call(document.querySelectorAll('details.owl-fold'));
+  function openFor(h){
+    if(!h||h.length<2)return;
+    var t=null;try{t=document.querySelector(h);}catch(e){}
+    if(!t)return;
+    var hit=false;
+    folds.forEach(function(f){if(f.contains(t)||t.contains(f)){f.open=true;hit=true;}});
+    if(hit)requestAnimationFrame(function(){t.scrollIntoView({behavior:'smooth',block:'start'});});
+  }
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');
+    if(a)openFor(a.getAttribute('href'));
+  });
+  window.addEventListener('hashchange',function(){openFor(location.hash);});
+  openFor(location.hash);
+})();
+/* Back to top */
   (function(){
     var b=document.createElement('button');b.id='toTop';b.setAttribute('aria-label','Back to top');b.innerHTML='&#8593;';
     document.body.appendChild(b);
