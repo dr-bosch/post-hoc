@@ -1436,6 +1436,12 @@ html{scroll-padding-top:56px;}
 .owl-footnote{margin-top:28px;padding-top:14px;border-top:1px solid var(--rule);font-family:'EB Garamond',serif;font-size:14px;font-style:italic;line-height:1.7;color:var(--parchment-dim);max-width:760px;}
 .owl-footnote a{color:var(--dusky-citron);text-decoration:none;border-bottom:1px solid rgba(212,192,106,.35);}
 .owl-footnote a:hover{border-bottom-color:var(--dusky-citron);}
+.jumpnav-break{display:none;}
+@media (max-width:760px){
+  .jumpnav{flex-wrap:wrap;overflow-x:visible;gap:6px;padding:8px 16px;}
+  .jumpnav-label{white-space:nowrap;}
+  .jumpnav-break{display:block;flex-basis:100%;height:0;}
+}
 /* collapsible ontology section (starts collapsed) */
 .owl-fold>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;padding:14px 18px;border:1px solid var(--rule-strong);border-radius:4px;background:var(--surface3);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--dusky-citron);transition:border-color .15s,background .15s;}
 .owl-fold>summary::-webkit-details-marker{display:none;}
@@ -1482,6 +1488,7 @@ html{scroll-padding-top:56px;}
   <a href="#hypotheses">Hypotheses</a>
   <a href="#site-link-map">Site Link Map</a>
   <a href="#redundancy">Redundancy Awareness</a>
+  <span class="jumpnav-break" aria-hidden="true"></span>
   <a href="#owl-layer">Ontology</a>
   <a href="#tairiscint">Tairiscint</a>
   <a href="#bulletin">Citizen's Bulletin</a>
