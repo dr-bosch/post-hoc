@@ -5,7 +5,7 @@
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>    <!-- Open Graph / Facebook, LinkedIn, Discord, etc. -->
   
     <meta property="og:title" content="Post Hoc Report · Interregnum Nullificans 2006–2026" />
-    <meta property="og:description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. EU Council Presidency assumed 1 July 2026; Regulation 2021/821 Article 26(4) evaluation window open 2026–2028." />
+    <meta property="og:description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. Irish EU Council Presidency 1 July – 31 December 2026 (Lithuania from 1 January 2027); Regulation 2021/821 Article 26(4) evaluation window open 10 September 2026 – 10 September 2028." />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://dr-bosch.github.io/post-hoc/report.html" />
     <meta property="og:site_name" content="Interregnum Nullificans Post Hoc Report" />
@@ -16,11 +16,11 @@
     <!-- Twitter / X Cards -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Interregnum Nullificans 2006–2026 - Post Hoc"/>
-    <meta name="twitter:description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. EU Council Presidency assumed 1 July 2026; Regulation 2021/821 Article 26(4) evaluation window open 2026–2028." />
+    <meta name="twitter:description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. Irish EU Council Presidency 1 July – 31 December 2026 (Lithuania from 1 January 2027); Regulation 2021/821 Article 26(4) evaluation window open 10 September 2026 – 10 September 2028." />
     <meta name="twitter:image" content="https://dr-bosch.github.io/post-hoc/og-image-report.jpg" />
 
     <!-- Optional extra meta tags for better SEO and previews -->
-    <meta name="description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. EU Council Presidency assumed 1 July 2026; Regulation 2021/821 Article 26(4) evaluation window open 2026–2028." />
+    <meta name="description" content="Pre-litigation public evidentiary record on the 20-year administrative non-decision by the Irish State under the Meinhardt Initiative. Irish EU Council Presidency 1 July – 31 December 2026 (Lithuania from 1 January 2027); Regulation 2021/821 Article 26(4) evaluation window open 10 September 2026 – 10 September 2028." />
 
   
 
@@ -33,7 +33,7 @@
 :root{
   --ink:#0a0910;--surface:#141018;--surface2:#1c1820;--surface3:#221e2a;--surface4:#2a2432;
   --rule:rgba(200,180,230,.09);--rule-strong:rgba(200,180,230,.17);--rule-dim:rgba(200,180,230,.05);
-  --parchment:#e8e3d4;--parchment-dim:#9e9887;--parchment-faint:#48404e;
+  --parchment:#e8e3d4;--parchment-dim:#9e9887;--parchment-faint:#9a92a6;
   --rivulet:#38c8b8;--rivulet-dim:#187868;--rivulet-bg:#081e1a;
   --citron:#d4c06a;--citron-dim:#7a6e28;--citron-bg:#1c1a08;
   --bordeaux:#b87898;--bordeaux-dim:#4a2838;--bordeaux-bg:#180d12;
@@ -545,25 +545,58 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 .timeline-anchor{scroll-margin-top:56px;height:0;}
 .tlt{width:100%;min-width:0;background:var(--surface);}
 .tlt tbody{background:var(--surface);}
+
+/* ─── v18k2 PRODUCTION-STANDARD REPAIR ─── */
+html{scroll-padding-top:0;}
+.ds,.card-section,.part-divider,.owl-relation,section[id]{scroll-margin-top:96px;}
+@media(max-width:760px){.ds,.card-section,.part-divider,.owl-relation,section[id]{scroll-margin-top:128px;}}
+.tlt{max-width:100%;}
+.st{white-space:normal;flex-shrink:1;}
+@media(max-width:520px){.tlt{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}}
+.jumpnav{position:sticky;top:38px;z-index:190;display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;padding:9px 36px;background:rgba(10,9,16,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule-strong);font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;}
+.jumpnav a{color:var(--parchment-dim);text-decoration:none;padding:2px 0;border-bottom:1px solid transparent;}
+.jumpnav a:hover,.jumpnav a:focus{color:var(--rivulet);border-bottom-color:var(--rivulet);}
+.jumpnav-break{display:none;}
+.fold{margin:0;}
+.fold>summary{list-style:none;cursor:pointer;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 18px;padding:6px 0 14px;border-bottom:1px solid var(--rule-strong);}
+.fold>summary::-webkit-details-marker{display:none;}
+.fold-label{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--rivulet);flex:1 1 100%;}
+.fold-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;line-height:1.15;color:var(--parchment);flex:1 1 auto;}
+.fold-hint{font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--parchment-dim);}
+.fold-hint::before{content:'▸ ';}
+.fold[open]>summary .fold-hint::before{content:'▾ ';}
+.fold[open]>summary .fold-hint{font-size:0;}
+.fold[open]>summary .fold-hint::before{font-size:10px;}
+.fold[open]>summary{margin-bottom:22px;}
+.fold>summary:focus-visible{outline:2px solid var(--rivulet);outline-offset:4px;}
+@media(max-width:900px){.jumpnav{padding:9px 20px;}.mrr-wrap{width:calc(100% + 40px);margin:18px -20px 34px;}}
+.sr-grid{grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));}
+.sr-card{min-width:0;}
+.sr-card-top{flex-wrap:wrap;}
+@media(max-width:760px){
+  .jumpnav{gap:6px 14px;font-size:10px;}
+  .jumpnav-break{display:block;flex-basis:100%;height:0;}
+  .fold-title{font-size:24px;}
+  .report-table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;}
+}
 </style>
-<base target="_blank">
-<base target="_blank">
 </head>
 <body>
 <div class="grain"></div>
 <div class="rbar">
-<div class="rbar-left"><div class="rbar-pip"></div>Live instrument · OMB-260331-CSD014 · Post Hoc Report · v18k2 · Oct 2026</div>
+<div class="rbar-left"><div class="rbar-pip"></div>Live instrument · OMB-260331-CSD014 · Post Hoc Report · Presidency-close update 22 Dec 2026</div>
 <div class="rbar-routing">
 <span class="rbar-arrow">→</span><span class="rbar-dest">PETI Art. 227 TFEU</span>
-<span class="rbar-arrow">·</span><span class="rbar-dest">European Ombudsman</span>
+<span class="rbar-arrow">·</span><span class="rbar-dest">Ombudsman (closed)</span>
 <span class="rbar-arrow">·</span><span class="rbar-dest">High Court</span>
 <span class="rbar-arrow">·</span><span class="rbar-dest">CJEU</span>
-<span class="rbar-arrow">·</span><span class="rbar-dest">Council Presidency: ACTIVE · midpoint passed 1 Oct 2026</span>
+<span class="rbar-arrow">·</span><span class="rbar-dest">Council Presidency: ends 31 Dec 2026 · Lithuania from 1 Jan 2027</span>
 <span class="rbar-arrow"> | </span>
 <span class="rbar-status">No determination · Twenty years</span>
 <span class="rbar-arrow">·</span><a href="https://dr-bosch.github.io/sitemap.html#tairiscint" class="rbar-link" rel="noopener">Tairiscint Mheinhart ↗</a>
 </div>
 </div>
+<nav class="jumpnav" aria-label="Report sections"><a href="#presidency-close">Presidency close</a><a href="#presidency">Presidency Paradox</a><a href="#hypotheses">Hypotheses</a><a href="#three-questions">Three Questions</a><span class="jumpnav-break"></span><a href="#resilience">Resilience</a><a href="#duty-to-determine">Duty to Determine</a><a href="#node-index">Node Index</a><a href="#tweet-thread">Thread</a></nav>
 <div class="page">
 <!-- ══ HEADER ══════════════════════════════════════════════════════════════════ -->
 
@@ -644,7 +677,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <header class="site-header">
 <div class="eyebrow">Meinhardt Initiative · Interregnum Nullificans · 2006–2026</div>
 <h1 class="h1">Post Hoc <em>Report</em></h1>
-<p class="site-sub">The Nullification Loop as Diagnostic of the Fundamental Polity. Submitted to EU institutional counterparts — PETI, CONT, BUDG, ECON, DEVE, COREPER II, DG TRADE/DEFIS — and before the European Ombudsman, the Irish High Court, and the CJEU simultaneously. This document does not argue toward relief. It describes what exists and what it means. This page is conformed to <em>Interregnum Nullificans</em> v18k2 (11 October 2026) and <em>State Operational Resilience</em> v8.1 (2 November 2026).</p>
+<p class="site-sub">The Nullification Loop as Diagnostic of the Fundamental Polity. Submitted to EU institutional counterparts — PETI, CONT, BUDG, ECON, DEVE, COREPER II, DG TRADE/DEFIS. No proceedings are on foot before the High Court or the CJEU; both tracks are reserved. This document does not argue toward relief. It describes what exists and what it means. This page is conformed to <em>Interregnum Nullificans</em> v20.3 (20 December 2026), <em>Tairiscint Mheinhart</em> v20.4 (13 December 2026) and <em>State Operational Resilience</em> v8.1 (2 November 2026).</p>
 <div class="bridge-strip">
 <div class="bridge-side left">
 <div class="bridge-side-label">Petitioner</div>
@@ -662,7 +695,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 </div>
 <div class="addr-grid">
-<div class="addr"><strong>Document type</strong>Post Hoc Analytical Report<br/><em>Date of record: conformed Oct–Nov 2026 · IN v18k2 · §XI v8.1</em></div>
+<div class="addr"><strong>Document type</strong>Post Hoc Analytical Report<br/><em>Date of record: conformed Dec 2026 · IN v20.3 · Tairiscint v20.4 · §XI v8.1</em></div>
 <div class="addr"><strong>Ombudsman ref.</strong>OMB-260331-CSD014<br/><em>Lodged 30 March 2026</em></div>
 <div class="addr"><strong>PETI petition</strong>Article 227 TFEU<br/><em>Pending admissibility</em></div>
 <div class="addr"><strong>High Court</strong>Order 84 reserved — none on foot<br/><em>S-2026-0018-FA&amp;T lapsed 7 Oct 2026</em></div>
@@ -675,7 +708,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <span class="badge bd-sand">Restatement without audit · 22 Aug 2024</span>
 <span class="badge bd-grape">OMB-260331-CSD014</span>
 <span class="badge bd-sherwood">Specification Mheinhardt (a)</span>
-<span class="badge bd-rivulet">Council Presidency · ACTIVE · midpoint 1 Oct 2026</span>
+<span class="badge bd-rivulet">Council Presidency · 1 Jul – 31 Dec 2026 · closing</span>
 <span class="badge bd-dr">Operational Resilience · §XI · v8.1 · Nov 2026</span><span class="badge bd-grape">Qualifying Submissions Bill 2026</span><span class="badge bd-sherwood">Act s.13 · DETE-MBURK-02755-2026</span><span class="badge bd-coral">PAC Stage 3 · 4 Nov 2026</span>
 </div>
 </header><div class="reading-paths">
@@ -689,7 +722,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <a class="rp-item" href="#argument-chain">
 <span class="rp-num">02</span>
 <span class="rp-title">Follow the argument</span>
-<span class="rp-sub">The argument unwound — 31 sequential steps</span>
+<span class="rp-sub">The argument unwound — 32 sequential steps</span>
 </a>
 <a class="rp-item" href="#node-index">
 <span class="rp-num">03</span>
@@ -723,9 +756,9 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </a>
 </div><div class="rp-part-index">Parts: <a href="#part-i-analytical">I Analytical</a> · <a href="#part-ii-documentary">II Documentary</a> · <a href="#part-iii-live">III Live</a> · <a href="#part-iv-foundation">IV Foundation</a></div>
 </div><section class="ds" id="constitutional-map">
-<div class="sec-label">Constitutional map · design_v46 · interactive</div>
+<div class="sec-label">Constitutional map</div>
 <h2 class="sec-h2">Navigate the <em>Record</em></h2>
-<p class="sec-sub">Click any card to navigate to the relevant section. Double-click for a full description of the argument. The structure mirrors the constitutional mapping diagram — each card is a node in the causal chain.</p>
+<p class="sec-sub">Each card is a node in the causal chain. Click to go to its section; double-click for the full description.</p>
 <div class="card-nav-inner">
 <!-- Sidebar column -->
 <div class="cn-sidebar-col">
@@ -736,7 +769,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="props-item"><strong>3.</strong><span>PETI admissibility pending decision</span></div>
 <div class="props-item"><strong>4.</strong><span>Art. 26(4) evaluation scope — may not reach the CA failure</span></div>
 <div class="props-item"><strong>5.</strong><span>DFA s.7 file undisclosed — may alter record</span></div>
-<div class="props-item"><strong>6.</strong><span>Presidency non-recusal assumed, not guaranteed</span></div>
+<div class="props-item"><strong>6.</strong><span>Presidency term ends 31 Dec 2026; the record carries forward</span></div>
 </div>
 <div class="transport-card" data-card="transport" onclick="NAV('#active-record')" ondblclick="MODAL(event,'transport')">
 <div class="transport-card-label">Transport and Energy</div>
@@ -751,19 +784,16 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Art. 40.3</div>
 <div class="cn-card-title">Article 40.3</div>
 <div class="cn-card-sub">Defend and vindicate — positive duty</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-blue" data-card="art45" onclick="NAV('#constitutional')" ondblclick="MODAL(event,'art45')">
 <div class="cn-card-label">Art. 45</div>
 <div class="cn-card-title">Article 45</div>
 <div class="cn-card-sub">Directive Principles — common good</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-blue" data-card="art93" onclick="NAV('#constitutional')" ondblclick="MODAL(event,'art93')">
 <div class="cn-card-label">Art. 9.3 + Preamble</div>
 <div class="cn-card-title">Article 9.3 + Preamble</div>
 <div class="cn-card-sub">Reciprocal civic compact</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Row 2: Ex Parte Propositions -->
@@ -773,19 +803,16 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Ex Parte</div>
 <div class="cn-card-title">Institutional competence</div>
 <div class="cn-card-sub">As constitutional imperative. O.R. methodology = deployable means.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-teal" data-card="fiduciary" onclick="NAV('#constitutional')" ondblclick="MODAL(event,'fiduciary')">
 <div class="cn-card-label">Ex Parte</div>
 <div class="cn-card-title">Fiduciary steward</div>
 <div class="cn-card-sub">State holds corpus as trustee. Not gatekeeper — beneficiary is public.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-teal" data-card="evid-policy" onclick="NAV('#epistemic')" ondblclick="MODAL(event,'evid-policy')">
 <div class="cn-card-label">Ex Parte</div>
 <div class="cn-card-title">Evidence-based policy</div>
 <div class="cn-card-sub">Non-assessment = non-vindication</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Row 3: Record Anchors -->
@@ -795,25 +822,21 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">TMS write-down · rail</div>
 <div class="cn-card-title">€50m — failed at Unit 1</div>
 <div class="cn-card-sub">Competence duty</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-coral" data-card="eowyn" onclick="NAV('#epistemic')" ondblclick="MODAL(event,'eowyn')">
 <div class="cn-card-label">Storm Éowyn</div>
 <div class="cn-card-title">Storm Éowyn</div>
 <div class="cn-card-sub">Life and person — Art. 40.3. Foreseeable; no framework.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-coral" data-card="eirgrid" onclick="NAV('#active-record')" ondblclick="MODAL(event,'eirgrid')">
 <div class="cn-card-label">EirGrid pricing</div>
 <div class="cn-card-title">EirGrid pricing</div>
 <div class="cn-card-sub">No benchmark = no vindication</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-coral" data-card="dod" onclick="NAV('#martin')" ondblclick="MODAL(event,'dod')">
 <div class="cn-card-label">DOD foreclosure</div>
 <div class="cn-card-title">DOD foreclosure</div>
 <div class="cn-card-sub">Breach of trust/steward. Unreasoned · 3× irrational.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <div class="cn-row-label chain">produces failure → nullification loop → triggers → maladministration → violates → right to be heard</div>
@@ -823,19 +846,16 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Past hypothetical</div>
 <div class="cn-card-title">Past hypothetical</div>
 <div class="cn-card-sub">Foreseeability. Record has quantified, realised harm.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-mauve" data-card="notice" onclick="NAV('#mechanism')" ondblclick="MODAL(event,'notice')">
 <div class="cn-card-label">Notice chain</div>
 <div class="cn-card-title">Notice chain</div>
 <div class="cn-card-sub">2006 · 2009 · 2020 · 2025. Foreseeability is actual knowledge.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-mauve" data-card="eu-overlay" onclick="NAV('#eu-map')" ondblclick="MODAL(event,'eu-overlay')">
 <div class="cn-card-label">EU law overlay</div>
 <div class="cn-card-title">EU law overlay</div>
 <div class="cn-card-sub">Art. 42.7 · Art. 4(3) TEU · Art. 47 CFR; Art. 40.3 Bunreacht as primary domestic anchor.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Wide: Foreclosure-by-Proxy -->
@@ -844,7 +864,6 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Wide finding · primary certiorari target</div>
 <div class="cn-card-title">Foreclosure-by-Proxy: reasons cited, none of them responsive</div>
 <div class="cn-card-sub">Reads as oversight until the rebuttal is checked against it — then it reads as something Article 40.3 does not excuse.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Separator: Tacit consent -->
@@ -860,13 +879,11 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Art. 45</div>
 <div class="cn-card-title">Article 45</div>
 <div class="cn-card-sub">Non-justiciable in itself but operative as <strong>interpretive constraint</strong> — Art. 40.3 carries the justiciable load.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 <div class="cn-card col-cosmic" data-card="dem-comp" onclick="NAV('#epistemic')" ondblclick="MODAL(event,'dem-comp')">
 <div class="cn-card-label">Democratised Computing</div>
 <div class="cn-card-title">Democratised Computing</div>
 <div class="cn-card-sub">Sovereign Solving Methods. O.R. corpus as public computational resource.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Wide: Fiduciary framing -->
@@ -875,7 +892,6 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="cn-card-label">Precision upgrade · fiduciary framing</div>
 <div class="cn-card-title">Fiduciary framing — precision upgrade</div>
 <div class="cn-card-sub">Corpus held in State custody = trust property; non-assessment = breach of fiduciary duty to beneficiary-public.</div>
-<div class="cn-card-hint">dbl-click · full description</div>
 </div>
 </div>
 <!-- Operational formulation red block -->
@@ -895,10 +911,8 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <button class="modal-close-btn" onclick="document.getElementById('modal-overlay').classList.remove('open')">Close</button>
 </div>
 </div>
-</div><section class="ds" id="node-index">
-<div class="sec-label">Node index · 24 bookmarks · tweet-ready</div>
-<h2 class="sec-h2">All <em>Nodes</em></h2>
-<p class="sec-sub">Every card in the constitutional map is independently addressable. Each bookmark is a self-contained description suitable for linking from a tweet, a petition, or a legal submission. Click to navigate; double-click any card above for an in-place description.</p>
+</div><section class="ds" id="node-index"><details class="fold" id="node-index-fold"><summary><span class="fold-label">Node index</span><span class="fold-title">All Nodes</span><span class="fold-hint">expand</span></summary>
+<p class="sec-sub">Every card in the constitutional map has its own link, suitable for a petition or a legal submission.</p>
 <div class="node-index">
 <a class="ni-item" href="#art403"><span class="ni-anchor">#art403</span><span class="ni-title">Article 40.3</span><span class="ni-sub">Defend and vindicate — positive duty · three independent grounds</span></a>
 <a class="ni-item" href="#art45"><span class="ni-anchor">#art45</span><span class="ni-title">Article 45</span><span class="ni-sub">Directive Principles — common good · interpretive constraint on Art. 40.3</span></a>
@@ -925,7 +939,11 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <a class="ni-item" href="#choke-points"><span class="ni-anchor">#choke-points</span><span class="ni-title">COMPET Choke-Points</span><span class="ni-sub">Six roles · notified 27 May 2026 · the loop ends where the map begins</span></a>
 <a class="ni-item" href="#pac-escalation"><span class="ni-anchor">#pac-escalation</span><span class="ni-title">The PAC Affirmative Act</span><span class="ni-sub">23 Apr 2026 deliberation · Stage 3 escalation 4 Nov 2026 · 159-day non-response</span></a>
 </div>
-<div class="sec-label" style="margin-top:28px">OWL Relations · 14 bookmarks · causal operators and provenance chain</div>
+<div class="sec-label" style="margin-top:28px">Section bookmark</div>
+<div class="node-index">
+<a class="ni-item" href="#presidency-close"><span class="ni-anchor">#presidency-close</span><span class="ni-title">What Carries Forward</span><span class="ni-sub">Irish Presidency ends 31 Dec 2026 · position at the close of term · Art. 26(4) window to 10 Sep 2028</span></a>
+</div>
+<div class="sec-label" style="margin-top:28px">Ontology relations · causal and provenance</div>
 <div class="node-index">
 <a class="ni-item" href="index.html#ignores"><span class="ni-anchor">#ignores</span><span class="ni-title">:ignores</span><span class="ni-sub">AdministrativeProcess → Submission · the initiating operator</span></a>
 <a class="ni-item" href="index.html#suppresses"><span class="ni-anchor">#suppresses</span><span class="ni-title">:suppresses</span><span class="ni-sub">Actor → CivicSignal · designed forgetting · Art. 40.3 Bunreacht; Art. 47 CFR</span></a>
@@ -936,15 +954,15 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <a class="ni-item" href="index.html#derived-from"><span class="ni-anchor">#derived-from</span><span class="ni-title">:derivedFrom</span><span class="ni-sub">Instrument → LegalInstrument · hermeneutic chain · traceability</span></a>
 <a class="ni-item" href="index.html#used"><span class="ni-anchor">#used</span><span class="ni-title">:used</span><span class="ni-sub">Activity → Instrument · appropriation · meaning beyond intent</span></a>
 <a class="ni-item" href="index.html#attributed-to"><span class="ni-anchor">#attributed-to</span><span class="ni-title">:attributedTo</span><span class="ni-sub">Document → Person · named accountability · Hypothesis B</span></a>
-<a class="ni-item" href="index.html#on-behalf-of"><span class="ni-anchor">#on-behalf-of</span><span class="ni-title">:onBehalfOf</span><span class="ni-sub">Person → Department · Art. 28.4.1 · collective executive responsibility</span></a>
+<a class="ni-item" href="index.html#on-behalf-of"><span class="ni-anchor">#on-behalf-of</span><span class="ni-title">:onBehalfOf</span><span class="ni-sub">Person → Department · Art. 28.4.2° · collective executive responsibility</span></a>
 <a class="ni-item" href="index.html#has-member"><span class="ni-anchor">#has-member</span><span class="ni-title">:hasMember</span><span class="ni-sub">Bundle → Instrument · requisite variety · legally coherent whole</span></a>
 <a class="ni-item" href="index.html#generated-by"><span class="ni-anchor">#generated-by</span><span class="ni-title">:generatedBy</span><span class="ni-sub">Instrument → Activity · timestamps the act · performative crystallisation</span></a>
-<a class="ni-item" href="index.html#associated-with"><span class="ni-anchor">#associated-with</span><span class="ni-title">:associatedWith</span><span class="ni-sub">Activity → Person · proximity without full attribution · open question</span></a>
-<a class="ni-item" href="index.html#informed-by"><span class="ni-anchor">#informed-by</span><span class="ni-title">:informedBy</span><span class="ni-sub">Activity → PriorActivity · sequencing · record as history</span></a>
+<a class="ni-item" href="index.html#associated-with"><span class="ni-anchor">#associated-with</span><span class="ni-title">:associatedWith</span><span class="ni-sub">Activity → Agent · proximity without full attribution · open question</span></a>
+<a class="ni-item" href="index.html#informed-by"><span class="ni-anchor">#informed-by</span><span class="ni-title">:informedBy</span><span class="ni-sub">Activity → Activity · sequencing · record as history</span></a>
 <a class="ni-item" href="index.html#no-determination"><span class="ni-anchor">#no-determination</span><span class="ni-title">:noDetermination</span><span class="ni-sub">NullDetermination → NullificationRecord · the constitutive absence</span></a>
 </div>
-</section><section class="ds" id="argument-chain">
-<div class="sec-label">The argument unwound · 28 steps · read in order</div>
+</details></section><section class="ds" id="argument-chain">
+<div class="sec-label">The argument unwound · 32 steps</div>
 <h2 class="sec-h2">The Argument <em>Unwound</em></h2>
 <p class="sec-sub">The complete logical chain from the originating event to the three questions before EU institutions. Each step is a bookmark. Click any step title to navigate to its full description. Follow the connectors to read the case as it was constructed.</p>
 <div class="arg-chain">
@@ -1133,7 +1151,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="ac-step-body">
 <div class="ac-step-top"><a class="ac-step-anchor" href="#presidency">#presidency</a><span class="ac-step-connector">crystallised by</span></div>
 <div class="ac-step-title"><a href="#presidency" style="color:inherit;text-decoration:none;">The Presidency Paradox</a></div>
-<div class="ac-step-premise">Ireland assumed the EU Council Presidency on July 1st, 2026 — chairing the precise Council formations governing dual-use technology controls, the exact domain in which the compliance failure is located. The Commission's Article 26(4) evaluation window opened September 10th, 2026: <strong>within the Presidency.</strong> The licensing authority was first presented with the corpus on that date, by Act s.13 request (DETE-MBURK-02755-2026). The midpoint passed on October 1st, 2026; the opportunity to determine within the Presidency period has not been taken. The structural paradox is absolute: the state configuration brokering Union-wide compromises on dual-use monitoring is the exact configuration operating a zero-determination record for twenty years.</div>
+<div class="ac-step-premise">Ireland assumed the EU Council Presidency on July 1st, 2026 — chairing the precise Council formations governing dual-use technology controls, the exact domain in which the compliance failure is located. The Commission's Article 26(4) evaluation window opened September 10th, 2026: <strong>within the Presidency.</strong> The licensing authority was first presented with the corpus on that date, by Act s.13 request (DETE-MBURK-02755-2026). The Presidency term ends on December 31st, 2026; no determination has been recorded within it. The structural paradox is absolute: the state configuration brokering Union-wide compromises on dual-use monitoring is the exact configuration operating a zero-determination record for twenty years.</div>
 </div>
 <div class="ac-step-arrow">↓</div>
 </div><div class="ac-step">
@@ -1208,7 +1226,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="ac-step-arrow">↓</div>
 </div><div class="ac-step">
-<div class="ac-step-num">29</div>
+<div class="ac-step-num">30</div>
 <div class="ac-step-body">
 <div class="ac-step-top"><a class="ac-step-anchor" href="#duty-to-determine">#duty-to-determine</a><span class="ac-step-connector">given statutory form</span></div>
 <div class="ac-step-title"><a href="#duty-to-determine" style="color:inherit;text-decoration:none;">The Duty to Determine</a></div>
@@ -1216,7 +1234,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="ac-step-arrow">↓</div>
 </div><div class="ac-step">
-<div class="ac-step-num">30</div>
+<div class="ac-step-num">31</div>
 <div class="ac-step-body">
 <div class="ac-step-top"><a class="ac-step-anchor" href="#no-interregnum-axiom">#no-interregnum-axiom</a><span class="ac-step-connector">grounded constitutionally</span></div>
 <div class="ac-step-title"><a href="#no-interregnum-axiom" style="color:inherit;text-decoration:none;">The No-Interregnum Axiom</a></div>
@@ -1224,7 +1242,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="ac-step-arrow">↓</div>
 </div><div class="ac-step">
-<div class="ac-step-num">31</div>
+<div class="ac-step-num">32</div>
 <div class="ac-step-body">
 <div class="ac-step-top"><a class="ac-step-anchor" href="#choke-points">#choke-points</a><span class="ac-step-connector">and procedurally articulated</span></div>
 <div class="ac-step-title"><a href="#choke-points" style="color:inherit;text-decoration:none;">The COMPET Choke-Points</a></div>
@@ -1233,8 +1251,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 </div><!-- /arg-chain -->
 </section><section class="ds card-section" id="art403">
-<span class="bookmark-url">#art403 · dr-bosch.github.io/post-hoc/report#art403</span>
-<div class="sec-label">Constitutional Foundation · Article 40.3 · from the constitutional map</div>
+<div class="sec-label">Constitutional Foundation · Article 40.3</div>
 <h2 class="sec-h2">Article 40.3</h2>
 <p class="sec-sub">Defend and vindicate — positive duty. Three independent grounds. Three different remedies. Not all defeated by the same institutional defence.</p>
 <div class="sal">
@@ -1249,8 +1266,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="art45">
-<span class="bookmark-url">#art45 · dr-bosch.github.io/post-hoc/report#art45</span>
-<div class="sec-label">Constitutional Foundation · Article 45 · from the constitutional map</div>
+<div class="sec-label">Constitutional Foundation · Article 45</div>
 <h2 class="sec-h2">Article 45</h2>
 <p class="sec-sub">Directive Principles — common good. Non-justiciable in itself. Operative as an interpretive constraint on Art. 40.3. Article 40.3 carries the justiciable load.</p>
 <div class="sal">
@@ -1260,8 +1276,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="art93">
-<span class="bookmark-url">#art93 · dr-bosch.github.io/post-hoc/report#art93</span>
-<div class="sec-label">Constitutional Foundation · Article 9.3 + Preamble · from the constitutional map</div>
+<div class="sec-label">Constitutional Foundation · Article 9.3 + Preamble</div>
 <h2 class="sec-h2">Article 9.3 + Preamble</h2>
 <p class="sec-sub">Reciprocal civic compact. Citizenship is not a one-way relationship. The Preamble commits to prudent and just social order.</p>
 <div class="sal">
@@ -1271,8 +1286,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="inst-comp">
-<span class="bookmark-url">#inst-comp · dr-bosch.github.io/post-hoc/report#inst-comp</span>
-<div class="sec-label">Ex Parte Proposition · Institutional Competence · from the constitutional map</div>
+<div class="sec-label">Ex Parte Proposition · Institutional Competence</div>
 <h2 class="sec-h2">Institutional competence</h2>
 <p class="sec-sub">As constitutional imperative. O.R. methodology = deployable means. Failure to deploy is failure of constitutional function, not merely administrative shortcoming.</p>
 <div class="sal">
@@ -1282,8 +1296,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="fiduciary">
-<span class="bookmark-url">#fiduciary · dr-bosch.github.io/post-hoc/report#fiduciary</span>
-<div class="sec-label">Ex Parte Proposition · Fiduciary Steward · from the constitutional map</div>
+<div class="sec-label">Ex Parte Proposition · Fiduciary Steward</div>
 <h2 class="sec-h2">Fiduciary steward</h2>
 <p class="sec-sub">State holds corpus as trustee. Not gatekeeper — the beneficiary is the public. Non-assessment is breach of fiduciary duty, not neutral administrative outcome.</p>
 <div class="sal">
@@ -1293,8 +1306,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="evid-policy">
-<span class="bookmark-url">#evid-policy · dr-bosch.github.io/post-hoc/report#evid-policy</span>
-<div class="sec-label">Ex Parte Proposition · Evidence-Based Policy · from the constitutional map</div>
+<div class="sec-label">Ex Parte Proposition · Evidence-Based Policy</div>
 <h2 class="sec-h2">Evidence-based policy</h2>
 <p class="sec-sub">Non-assessment = non-vindication. Holding available analytical tools in abeyance is a decision not to act as best it may.</p>
 <div class="sal">
@@ -1304,8 +1316,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="tms">
-<span class="bookmark-url">#tms · dr-bosch.github.io/post-hoc/report#tms</span>
-<div class="sec-label">Record Anchor · TMS Write-Down · from the constitutional map</div>
+<div class="sec-label">Record Anchor · TMS Write-Down</div>
 <h2 class="sec-h2">TMS write-down · €50m</h2>
 <p class="sec-sub">Unit 1. Competence duty. Risk-modelling framework in State custody. Write-down occurred without the framework having been used.</p>
 <div class="sal">
@@ -1315,8 +1326,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="eowyn">
-<span class="bookmark-url">#eowyn · dr-bosch.github.io/post-hoc/report#eowyn</span>
-<div class="sec-label">Record Anchor · Storm Éowyn · from the constitutional map</div>
+<div class="sec-label">Record Anchor · Storm Éowyn</div>
 <h2 class="sec-h2">Storm Éowyn</h2>
 <p class="sec-sub">Life and person — Art. 40.3. Foreseeable; no framework. OEP finding of adequacy written in the storm's aftermath. Internally incoherent. Reviewable under O'Keeffe.</p>
 <div class="sal">
@@ -1330,8 +1340,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="eirgrid">
-<span class="bookmark-url">#eirgrid · dr-bosch.github.io/post-hoc/report#eirgrid</span>
-<div class="sec-label">Record Anchor · EirGrid Pricing · from the constitutional map</div>
+<div class="sec-label">Record Anchor · EirGrid Pricing</div>
 <h2 class="sec-h2">EirGrid pricing</h2>
 <p class="sec-sub">Property and livelihood rights. No benchmark = no vindication. Network-optimisation models in State custody. Vicarious State Responsibility.</p>
 <div class="sal">
@@ -1341,8 +1350,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="dod">
-<span class="bookmark-url">#dod · dr-bosch.github.io/post-hoc/report#dod</span>
-<div class="sec-label">Record Anchor · DOD Foreclosure · from the constitutional map</div>
+<div class="sec-label">Record Anchor · DOD Foreclosure</div>
 <h2 class="sec-h2">DOD foreclosure</h2>
 <p class="sec-sub">McEntee Foreclosure · February 4th, 2026 · Ref. DOD-MO-01201-2025. Breach of trust and stewardship. Unreasoned on three independent grounds under O'Keeffe. Reasons failure under Meadows.</p>
 <div class="sal">
@@ -1352,8 +1360,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="past-hyp">
-<span class="bookmark-url">#past-hyp · dr-bosch.github.io/post-hoc/report#past-hyp</span>
-<div class="sec-label">Consequence · Past Hypothetical · from the constitutional map</div>
+<div class="sec-label">Consequence · Past Hypothetical</div>
 <h2 class="sec-h2">Past hypothetical</h2>
 <p class="sec-sub">Foreseeability is actual knowledge. Record has quantified, realised harm. The State received the corpus, received notice of its applicability, witnessed the harm.</p>
 <div class="sal">
@@ -1363,8 +1370,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="notice">
-<span class="bookmark-url">#notice · dr-bosch.github.io/post-hoc/report#notice</span>
-<div class="sec-label">Consequence · Notice Chain · from the constitutional map</div>
+<div class="sec-label">Consequence · Notice Chain</div>
 <h2 class="sec-h2">Notice chain</h2>
 <p class="sec-sub">2006 · 2009 · 2020 · 2025. Foreseeability is actual knowledge. Four dates that eliminate any future claim of institutional ignorance.</p>
 <div class="sal">
@@ -1374,8 +1380,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="eu-overlay">
-<span class="bookmark-url">#eu-overlay · dr-bosch.github.io/post-hoc/report#eu-overlay</span>
-<div class="sec-label">Consequence · EU Law Overlay · from the constitutional map</div>
+<div class="sec-label">Consequence · EU Law Overlay</div>
 <h2 class="sec-h2">EU law overlay</h2>
 <p class="sec-sub">Art. 4(3) TEU · Art. 40.3 Bunreacht · Art. 47 CFR. Art. 41 CFR is addressed to EU institutions only (Cicala; YS; PI; Hungeod). Not contingent on success of the underlying claim.</p>
 <div class="sal">
@@ -1386,8 +1391,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="foreclosure">
-<span class="bookmark-url">#foreclosure · dr-bosch.github.io/post-hoc/report#foreclosure</span>
-<div class="sec-label">Wide Finding · Foreclosure-by-Proxy · from the constitutional map</div>
+<div class="sec-label">Wide Finding · Foreclosure-by-Proxy</div>
 <h2 class="sec-h2">Foreclosure-by-Proxy</h2>
 <p class="sec-sub">Reasons cited; none of them responsive. Reads as oversight until the rebuttal is checked against it. Then it reads as something Article 40.3 does not excuse.</p>
 <div class="sal">
@@ -1401,8 +1405,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="tacit">
-<span class="bookmark-url">#tacit · dr-bosch.github.io/post-hoc/report#tacit</span>
-<div class="sec-label">Interpretive Separator · Tacit Consent · from the constitutional map</div>
+<div class="sec-label">Interpretive Separator · Tacit Consent</div>
 <h2 class="sec-h2">Tacit consent to mediocrity</h2>
 <p class="sec-sub">Or capture by vested interests. Mechanism: a nullification loop, structured non-processing. Two readings in tension. Legal analysis does not require selection between them.</p>
 <div class="sal">
@@ -1412,8 +1415,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="art45nj">
-<span class="bookmark-url">#art45 · dr-bosch.github.io/post-hoc/report#art45</span>
-<div class="sec-label">Interpretive Framework · Article 45 · from the constitutional map</div>
+<div class="sec-label">Interpretive Framework · Article 45</div>
 <h2 class="sec-h2">Article 45</h2>
 <p class="sec-sub">Non-justiciable in itself —but operative as interpretive constraint. Article 40.3 carries the justiciable load. Article 45 shapes the quality of the duty Art. 40.3 imposes.</p>
 <div class="sal">
@@ -1423,8 +1425,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="dem-comp">
-<span class="bookmark-url">#dem-comp · dr-bosch.github.io/post-hoc/report#dem-comp</span>
-<div class="sec-label">Interpretive Framework · Democratised Computing · from the constitutional map</div>
+<div class="sec-label">Interpretive Framework · Democratised Computing</div>
 <h2 class="sec-h2">Democratised Computing</h2>
 <p class="sec-sub">Sovereign Solving Methods. O.R. corpus as public computational resource. Twenty years of non-assessment has privatised the benefit of the corpus to incumbents while denying it to the public.</p>
 <div class="sal">
@@ -1434,8 +1435,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="fiduciary-frame">
-<span class="bookmark-url">#fiduciary-frame · dr-bosch.github.io/post-hoc/report#fiduciary-frame</span>
-<div class="sec-label">Precision Upgrade · Fiduciary Framing · from the constitutional map</div>
+<div class="sec-label">Precision Upgrade · Fiduciary Framing</div>
 <h2 class="sec-h2">Fiduciary framing — precision upgrade</h2>
 <p class="sec-sub">Corpus held in State custody = trust property. Non-assessment = breach of fiduciary duty to beneficiary-public. Remedy includes equitable relief.</p>
 <div class="sal">
@@ -1445,8 +1445,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="operational">
-<span class="bookmark-url">#operational · dr-bosch.github.io/post-hoc/report#operational</span>
-<div class="sec-label">Operational Formulation · High Court Grounds · from the constitutional map</div>
+<div class="sec-label">Operational Formulation · High Court Grounds</div>
 <h2 class="sec-h2">Operational formulation</h2>
 <p class="sec-sub">For ministerial correspondence and High Court grounds. The distinction between failure and decision is the jurisprudential pivot of the entire record.</p>
 <div class="sal">
@@ -1461,8 +1460,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
 </section><section class="ds card-section" id="transport">
-<span class="bookmark-url">#transport · dr-bosch.github.io/post-hoc/report#transport</span>
-<div class="sec-label">Transport and Energy · Sidebar · from the constitutional map</div>
+<div class="sec-label">Transport and Energy · Sidebar</div>
 <h2 class="sec-h2">Transport and Energy</h2>
 <p class="sec-sub">O.R. corpus unassessed since 2006. 20-year delay, compounding annually. EirGrid, haulier network, modal lock-in.</p>
 <div class="sal">
@@ -1471,8 +1469,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <p><strong>In Energy:</strong> the O.R. corpus contained grid-optimisation models directly applicable to EirGrid's dispatch and pricing functions. The headline transport figure is the €50m rail TMS write-down. The broader energy cost includes every inefficient dispatch decision, every sub-optimal capital allocation, and every pricing outcome that would have been improved by an independent network-optimisation benchmark. <strong>The 20-year delay is not a sunk cost. It is an ongoing, compounding, annually quantifiable loss</strong> — the cost of operating a complex national infrastructure without the analytical tools that were in State custody and available for use.</p>
 </div>
 <a class="back-to-map" href="#constitutional-map">Constitutional map</a>
-</section><div class="part-divider" id="part-i-analytical"><div class="part-divider-label">Part I</div><div class="part-divider-title">Analytical Record · Sections I–VIII</div><div class="part-divider-sub">Phenomenon · Mechanism · Epistemic · Constitutional · Foreknowledge · Presidency · EU Law · Hypotheses</div></div><section class="ds" id="phenomenon"><span class="bookmark-url">#phenomenon · dr-bosch.github.io/post-hoc/report#phenomenon</span>
-<div class="sec-label">Section I · #phenomenon</div>
+</section><div class="part-divider" id="part-i-analytical"><div class="part-divider-label">Part I</div><div class="part-divider-title">Analytical Record · Sections I–VIII</div><div class="part-divider-sub">Phenomenon · Mechanism · Epistemic · Constitutional · Foreknowledge · Presidency · EU Law · Hypotheses</div></div><section class="ds" id="phenomenon"><div class="sec-label">Section I</div>
 <h2 class="sec-h2">The <em>Phenomenon</em></h2>
 <p class="sec-sub">A statutory obligation circulating indefinitely through a network of formally valid procedural outputs without any node holding the obligation to produce a substantive determination.</p>
 <div class="sal">
@@ -1485,8 +1482,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-lbl">Diagnostic significance</div>
 <div class="inset-txt">The significance of the Loop is not what it says about Ireland. It is what it says about the structural possibility latent in every differentiated administrative system: that a statutory obligation can circulate indefinitely through a network of formally valid procedural outputs without any node holding the obligation to produce a substantive determination. <strong>The Nullification Loop is not an anomaly. It is a structural attractor.</strong></div>
 </div>
-</section><section class="ds" id="mechanism"><span class="bookmark-url">#mechanism · dr-bosch.github.io/post-hoc/report#mechanism</span>
-<div class="sec-label">Section II · #mechanism</div>
+</section><section class="ds" id="mechanism"><div class="sec-label">Section II</div>
 <h2 class="sec-h2">The Five-Stage <em>Mechanism</em></h2>
 <p class="sec-sub">Personnel-independent. Invariant across six Taoisigh and every institutional restructuring of the period. Each stage produces a procedurally valid output. The sequence of valid outputs produces no determination.</p>
 <table class="report-table">
@@ -1503,8 +1499,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-lbl">Self-sealing mechanism</div>
 <div class="inset-txt">Stage 5 returns the system to Stage 1 with fresh personnel who encounter the record as a new submission. No stage requires any actor to hold the full institutional picture. No stage produces a determination susceptible to review. <strong>The architecture provides individual cover for collective failure at every node simultaneously.</strong></div>
 </div>
-</section><section class="ds" id="epistemic"><span class="bookmark-url">#epistemic · dr-bosch.github.io/post-hoc/report#epistemic</span>
-<div class="sec-label">Section III · #epistemic</div>
+</section><section class="ds" id="epistemic"><div class="sec-label">Section III</div>
 <h2 class="sec-h2">The Epistemic <em>Dimension</em></h2>
 <p class="sec-sub">The Loop is not merely a procedural failure. It is an epistemic one. Phainocracy: governance through the maintenance of appearances.</p>
 <div class="sal">
@@ -1514,8 +1509,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <p>In June 2025, the Office of Emergency Planning issued a written conclusion that OR methodologies were already in use across many sectors. This conclusion was issued <strong>without any qualitative evaluation of the submitted corpus</strong> — and critically, was issued four months and eight days after Storm Éowyn, during which the OEP itself was operationally overwhelmed. A finding of adequacy reached in the immediate aftermath of a nationally acknowledged emergency planning failure is internally incoherent on the face of the public record. It is reviewable under <em>O'Keeffe v An Bord Pleanála</em> [1993] without further argument.</p>
 <p>The <strong>McEntee Foreclosure</strong> of February 4th, 2026 completed the epistemic substitution at ministerial level. It cited the OEP's June 2025 letter as dispositive without acknowledging the formal rebuttal of June 3rd, 2025 — a rebuttal that was never answered across eight subsequent months. A minister cannot satisfy a statutory evaluation obligation by citing contested, unanswered conclusions as settled authority. The Foreclosure is the <strong>primary certiorari target</strong> on three independent irrationality grounds under <em>O'Keeffe</em> and on reasons failure under <em>Meadows v Minister for Justice</em> [2010] 2 IR 701.</p>
 </div>
-</section><section class="ds" id="constitutional"><span class="bookmark-url">#constitutional · dr-bosch.github.io/post-hoc/report#constitutional</span>
-<div class="sec-label">Section IV · #constitutional</div>
+</section><section class="ds" id="constitutional"><div class="sec-label">Section IV</div>
 <h2 class="sec-h2">The Constitutional <em>Dimension</em></h2>
 <p class="sec-sub">Article 40.3 imposes a positive obligation — not passive — to defend and vindicate. Three independent grounds. Three different remedies. Not all defeated by the same institutional defence.</p>
 <table class="report-table">
@@ -1530,8 +1524,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-lbl">Durability under adversarial review</div>
 <div class="inset-txt">These three grounds are independently sufficient. They address different elements of Art. 40.3. They engage different remedies. <strong>They are not all defeated by the same institutional defence</strong> — which is precisely what makes the threefold structure durable under adversarial review.</div>
 </div>
-</section><section class="ds" id="martin"><span class="bookmark-url">#martin · dr-bosch.github.io/post-hoc/report#martin</span>
-<div class="sec-label">Section V · #martin</div>
+</section><section class="ds" id="martin"><div class="sec-label">Section V</div>
 <h2 class="sec-h2">The Martin <em>Foreknowledge</em></h2>
 <p class="sec-sub">Taoiseach Micheál Martin is not one of many silent ministers in this record. He is the institution. His personal liability is founded on a continuous, documented sequence of epistemic undertakings made and suppressed across every office he has held.</p>
 <table class="report-table">
@@ -1547,20 +1540,33 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-lbl">Section 7 demand · OMB-260331-CSD014</div>
 <div class="inset-txt">When the Section 7 statutory powers of the Ombudsman extract the DFA internal file — the routing and suppression records of the February 2009 presentation — that file will show what Martin's office did with O'Leary's report commitment and Cronin's written undertaking. <strong>That is the document the seventeen-and-a-half year silence has been protecting.</strong></div>
 </div>
-</section><section class="ds" id="presidency"><span class="bookmark-url">#presidency · dr-bosch.github.io/post-hoc/report#presidency</span>
-<div class="sec-label">Section VI · #presidency</div>
+</section><section class="ds" id="presidency"><div class="sec-label">Section VI</div>
 <h2 class="sec-h2">The Presidency <em>Paradox</em></h2>
-<p class="sec-sub">Ireland assumes the rotating Presidency of the Council of the European Union on July 1st, 2026 — chairing the precise domain in which the compliance failure documented in this record is located. The structural paradox is absolute.</p>
+<p class="sec-sub">Ireland holds the rotating Presidency of the Council of the European Union from July 1st to December 31st, 2026 (Lithuania follows on January 1st, 2027) — chairing the precise domain in which the compliance failure documented in this record is located. The structural paradox is absolute.</p>
 <table class="report-table">
 <thead><tr><th>Date</th><th>Event</th><th>Structural significance</th></tr></thead>
 <tbody>
-<tr class="col-ci"><td>July 1st, 2026</td><td>Ireland assumes the EU Council Presidency.</td><td>Irish officials chair dual-use control proceedings with a twenty-year non-determination record on file. The Presidency budget stands at €293m+ against a 2013 baseline of ~€50m (OPW €51m; Garda €125m). The state configuration brokering Union-wide compromises is the exact configuration operating a zero-determination record behind a fractured, memory-deficient domestic architecture.</td></tr>
+<tr class="col-ci"><td>July 1st, 2026</td><td>Ireland assumes the EU Council Presidency (term to December 31st, 2026).</td><td>Irish officials chair dual-use control proceedings with a twenty-year non-determination record on file. The Presidency budget stands at €293m+ against a 2013 baseline of ~€50m (OPW €51m; Garda €125m). The state configuration brokering Union-wide compromises is the exact configuration operating a zero-determination record behind a fractured, memory-deficient domestic architecture.</td></tr>
 <tr class="col-sa"><td>September 10th, 2026</td><td>Article 26(4) evaluation window of Reg. 2021/821 opens (10 Sep 2026 – 10 Sep 2028).</td><td>The Commission's work programme targets Q4 2026; the Irish compliance record is available to the evaluation at technical desk level as an unremediated, systemic breach — insulated from domestic administrative filtering. The licensing authority was first presented with the corpus on this date, by Act s.13 request (DETE-MBURK-02755-2026).</td></tr>
-<tr class="col-ri"><td>September 10th, 2028</td><td>Commission evaluation report submitted.</td><td>Compliance record fixed. Ireland's Presidency conduct part of the permanent institutional record.</td></tr><tr class="col-co"><td>October 1st, 2026</td><td>Presidency midpoint passed.</td><td>Ample opportunity existed within the Presidency period to review the Formal Complaint, identify the competent authority, and initiate a determination. None has been taken.</td></tr>
+<tr class="col-ri"><td>September 10th, 2028</td><td>Commission evaluation report submitted.</td><td>Compliance record fixed. Ireland's Presidency conduct part of the permanent institutional record.</td></tr><tr class="col-co"><td>October 1st, 2026</td><td>Presidency midpoint passed.</td><td>No determination was recorded in the first half of the Presidency period.</td></tr><tr class="col-co"><td>December 31st, 2026</td><td>Irish Presidency term ends.</td><td>No determination was recorded within the Presidency period. The Presidency is not claimed to create a legal duty; the record carries forward unchanged (see What Carries Forward below).</td></tr><tr class="col-sa"><td>January 1st, 2027</td><td>Lithuania assumes the Presidency (to June 30th, 2027); Greece follows July–December 2027.</td><td>The Article 26(4) evaluation continues under a new Presidency. The rotation changes the chair, not the Irish record.</td></tr>
 </tbody>
 </table>
-</section><section class="ds" id="eu-map"><span class="bookmark-url">#eu-map · dr-bosch.github.io/post-hoc/report#eu-map</span>
-<div class="sec-label">Section VII · #eu-map</div>
+</section><section class="ds" id="presidency-close"><div class="sec-label">Section VI-A</div>
+<h2 class="sec-h2">What Carries <em>Forward</em></h2>
+<p class="sec-sub">Ireland's Council Presidency ends on December 31st, 2026. The rotation changes the chair of the Council; it does not change the questions on the record. This section fixes the position at the close of the term.</p>
+<table class="report-table">
+<thead><tr><th>Item</th><th>Position at the close of the term</th><th>Carries forward</th></tr></thead>
+<tbody>
+<tr class="col-ci"><td>Council Presidency</td><td>Irish term July 1st – December 31st, 2026. Lithuania January 1st – June 30th, 2027; Greece July – December 2027.</td><td>The rotation passes the chair on. The Irish record is not part of the handover.</td></tr>
+<tr class="col-sa"><td>Article 26(4) evaluation</td><td>Window opened September 10th, 2026 and runs to September 10th, 2028.</td><td>The window stays open to September 10th, 2028. This record does not state that the evaluation has commenced, or what its object is.</td></tr>
+<tr class="col-co"><td>Determination of the submitted material</td><td>No determination recorded within the Presidency period.</td><td>The question is unchanged: DETE is the national competent authority; DFA is the consultation body.</td></tr>
+<tr class="col-dr"><td>Act s.13 request<br/>DETE-MBURK-02755-2026</td><td>Filed September 10th, 2026; no response recorded in this record.</td><td>Cautious date January 1st, 2027 for any further step; counsel to advise. Not a confirmed deadline.</td></tr>
+<tr class="col-gp"><td>Ombudsman<br/>OMB-260331-CSD014</td><td>Closed by the Office on October 29th, 2026.</td><td>Window to January 29th, 2027, counsel to advise. Older closures are out of time on their face; the extension argument is reserved on a dated chronology.</td></tr>
+<tr class="col-sa"><td>Dated anchors<br/>as of 11 Dec. 2026</td><td>Twenty years and seven months since May 2006. Seventeen years and ten months since the Irish Aid presentation of 5 Feb. 2009. Seventeen years and two months since the Ministerial undertaking of 25 Sep. 2009.</td><td>Three undertakings were given across those years; none has been kept and none has been formally withdrawn.</td></tr><tr class="col-gp"><td>Order 84 RSC</td><td>No proceedings on foot. The JCFAT decision of 7 Jul. 2026 was out of time on 7 Oct. 2026 without an application. The 4 Feb. 2026 closure is elapsed on its face.</td><td>Extension reserved on a dated chronology of delay. A letter to precede any application.</td></tr><tr class="col-dr"><td>European track</td><td>PETI (Art. 227 TFEU) informally filed March 2026; admissibility unconfirmed. Council saisine and COMPET notice of 27 May 2026. Commission consultation closed 15 Oct. 2026; submission made.</td><td>No European Ombudsman complaint is pursued until scope is confirmed. No CJEU proceedings on foot; an Art. 267 reference needs a national court.</td></tr><tr class="col-ri"><td>Qualifying Submissions (Duty to Determine) Bill 2026</td><td>A proposal in the public domain. Not law.</td><td>Proposed lawful terminus for every qualifying submission.</td></tr>
+</tbody>
+</table>
+<p class="sec-sub" style="margin-top:18px;">The Presidency is context for this record, not a source of any legal duty relied on in it. Nothing in this section attributes fault to any person.</p><p class="sec-sub" style="margin-top:8px;font-size:12px;">Conformed to <em>Interregnum Nullificans</em> v20.3 (20 December 2026) and <em>Tairiscint Mheinhart</em> v20.4 (13 December 2026).</p>
+</section><section class="ds" id="eu-map"><div class="sec-label">Section VII</div>
 <h2 class="sec-h2">The EU Institutional <em>Map</em></h2>
 <p class="sec-sub">Each EU counterpart encounters the record through a different institutional aperture. The phenomenon is the same across all apertures.</p>
 <table class="report-table">
@@ -1575,8 +1581,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tr class="col-ri"><td>SSCEUST</td><td>Seanad Select Committee on EU Scrutiny and Transparency</td><td>Art. 4(3) TEU; the scrutiny function</td><td>SSCEUST-I-2026-074 (12 March 2026): submission refused by the Secretariat without committee vote, without citing a Standing Order, without statutory basis. Senator McDowell placed on record (3 March 2026) that the scrutiny function had been 'effectively opposed and sabotaged for years.'</td></tr><tr class="col-ab"><td>DG TRADE / DG DEFIS</td><td>Reg. 2021/821 evaluation; technical desk processing</td><td>Art. 26 evaluation mandate; Member State compliance record</td><td>The evaluation is mandatory; the Article 26(4) window opened on 10 September 2026. It operates on the Member State compliance record as an environmental fact — not as a communication subject to domestic procedural filtering. The Council Secretariat was notified on 22 April 2026; the Commission-side desk officer is the counterpart target.</td></tr>
 </tbody>
 </table>
-</section><section class="ds" id="hypotheses"><span class="bookmark-url">#hypotheses · dr-bosch.github.io/post-hoc/report#hypotheses</span>
-<div class="sec-label">Section VIII · #hypotheses</div>
+</section><section class="ds" id="hypotheses"><div class="sec-label">Section VIII</div>
 <h2 class="sec-h2">Three Interpretive <em>Hypotheses</em></h2>
 <p class="sec-sub">Not mutually exclusive. The legal analysis does not require selection between them. On every reading: the duty was not discharged; the harm is established; the remedy is available. Quantum varies. Liability does not.</p>
 <div class="hyp-grid">
@@ -1597,7 +1602,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 </div>
 <div class="hyp-convergence">
-    What all three hypotheses share: <strong>the duty was not discharged. The harm is established. The remedy is available.</strong> The record is publicly indexed, transmitted to EU institutional recipients, and before the European Ombudsman, the PETI Committee, and the Commission's mandatory evaluation simultaneously. Ireland holds 46 open infringement cases before the Commission and 6 referred to the CJEU [unverified]. The Article 26(4) evaluation window opened on September 10th, 2026. The Presidency midpoint passed on October 1st, 2026. The <em>Qualifying Submissions (Duty to Determine) Bill 2026</em> is in the public domain.
+    What all three hypotheses share: <strong>the duty was not discharged. The harm is established. The remedy is available.</strong> The record is publicly indexed, transmitted to EU institutional recipients, and before the PETI Committee and the Commission's mandatory evaluation simultaneously. Ireland holds 46 open infringement cases before the Commission and 6 referred to the CJEU [unverified]. The Article 26(4) evaluation window opened on September 10th, 2026. The Presidency midpoint passed on October 1st, 2026. The <em>Qualifying Submissions (Duty to Determine) Bill 2026</em> is in the public domain.
   </div>
 </section><div class="part-divider" id="part-ii-documentary"><div class="part-divider-label">Part II</div><div class="part-divider-title">Documentary Record · 2006–2026</div><div class="part-divider-sub">Institutional Status · Terms · Timeline · EU-Law Survey · Memorandum</div></div><section class="ds" style="padding-top:36px;">
 <div class="sec-label">Bridge controls</div>
@@ -1675,10 +1680,10 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="sr-card-field"><span class="sr-field-lbl">First notice</span><span class="sr-date">13 Apr. 2026 (Governance Gap paper) · deliberated 23 Apr. 2026</span></div>
 <div class="sr-card-field"><span class="sr-field-lbl">Outstanding obligation</span><span class="sr-out">Determine remit engagement on the cross-departmental O.R. expenditure question (~287 public bodies under the C&AG); if engaged, initiate scrutiny — supplementary referral DPER (primary), DETE (secondary), Taoiseach (tertiary); if not engaged, identify the alternative competent body. Publish the DCC&S response committed 28 May 2026. 159 days since the 29 May clarification; 86 since the 10 Aug demand.</span></div>
 </div>
-<div class="sr-card" data-tags="prep european ombudsman cjeu article 228">
-<div class="sr-card-top"><div><span class="sr-inst">European Ombudsman + CJEU</span><span class="sr-cap">EU supranational · filings prepared</span></div><span class="st st-prep">◈ In preparation — Art. 228 TFEU · admissibility for Irish public bodies unconfirmed</span></div>
-<div class="sr-card-field"><span class="sr-field-lbl">First notice</span><span class="sr-date">Mar. 2025 (CJEU) · 2026 (Euro Ombudsman)</span></div>
-<div class="sr-card-field"><span class="sr-field-lbl">Outstanding obligation</span><span class="sr-out">Union-institution reach only; re-scoped after solicitor review of CJEU access (Arts. 259, 263, 265, 267)</span></div>
+<div class="sr-card" data-tags="res european ombudsman cjeu article 228">
+<div class="sr-card-top"><div><span class="sr-inst">European Ombudsman + CJEU</span><span class="sr-cap">EU supranational · no filing</span></div><span class="st st-prep">◈ Not pursued — European Ombudsman scope unconfirmed; no CJEU proceedings on foot</span></div>
+<div class="sr-card-field"><span class="sr-field-lbl">First notice</span><span class="sr-date">Mar. 2025 (CJEU notification; not a proceeding)</span></div>
+<div class="sr-card-field"><span class="sr-field-lbl">Outstanding obligation</span><span class="sr-out">Union-institution reach only. No European Ombudsman complaint is pursued until scope is confirmed. An Art. 267 reference needs a national court (Arts. 259, 263, 265 do not reach this record).</span></div>
 </div>
 <div class="sr-card" data-tags="dec ssceust seanad scrutiny transparency">
 <div class="sr-card-top"><div><span class="sr-inst">SSCEUST</span><span class="sr-cap">Seanad Select Committee on EU Scrutiny and Transparency</span></div><span class="st st-dec">✗ Refused (SSCEUST-I-2026-074) · no statutory basis</span></div>
@@ -1981,7 +1986,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tr class="tlr" onclick="T('dCP3')"><td class="tdc"><span class="tdm">26 Nov. 2025</span><span class="tds cp"><span class="pip"></span>Contact Point 3</span></td><td class="tc"><div class="tev">Reply to Defence declination. CC: JCEUA, six committees, SecGen to Government. <strong>Mandamus flagged — third time on record.</strong> Constitutional contradiction stated. Nullification Loop becoming visible.<div class="exp">Read commentary</div></div></td><td class="tc"><div class="teu">DFA–DOD dual-use conflux; Reg. 428/2009 named by Foreign Affairs and Trade Clerk (30 Oct letter); Art. 40.3 Bunreacht impartiality standard (Art. 41 CFR is addressed to EU institutions only).</div></td><td class="tc"><div class="tma">Challenge issued and not answered: provide a statutory account of inapplicability or concede review is warranted. The Silence Veto operates here in response to a formally stated constitutional contradiction.</div></td></tr>
 <tr class="dwr" id="dCP3"><td class="dwc" colspan="4"><div class="dwi"><div class="dw-ey">26 November 2025 · Contact Point 3 · Mandamus, third instance</div><div class="dw-bo"><p>The submission distributed the full constitutional analysis to six additional Oireachtas committees and to the Secretary General to the Government simultaneously with its reply to the Defence Committee. The Foreign Affairs and Trade Clerk's letter of 30 October — referenced here — named Regulation 428/2009 by number, the first time the Oireachtas Secretariat itself acknowledged the operative legal framework. That acknowledgement was not followed by any engagement with its implications. Silence in response to a formally stated constitutional contradiction is the Silence Veto operating at its most consequential.</p></div></div></td></tr>
 <tr class="tlr" onclick="T('dCP4')"><td class="tdc"><span class="tdm">27 Nov. 2025</span><span class="tds cp"><span class="pip"></span>Contact Point 4</span></td><td class="tc"><div class="tev"><strong>First of six direct approaches to Commissioner McGrath.</strong> CC: JCEUA, IIEA, ECJ Registry. Ireland's conduct characterised as potential breach of Art. 2 TEU. Data sovereignty named. EU Council Presidency invoked as structural deadline.<div class="exp">Read commentary</div></div></td><td class="tc"><div class="teu">Art. 2 TEU (rule of law; legal certainty); GDPR lead-supervisor sovereignty; EU Council Presidency (structural deadline).</div></td><td class="tc"><div class="tma">No response from JCEUA. The Committee was copied on the characterisation that Ireland's conduct may constitute an Art. 2 TEU breach. Silence in response to a formal legal characterisation is itself an evidentiary datum.</div></td></tr>
-<tr class="dwr" id="dCP4"><td class="dwc" colspan="4"><div class="dwi"><div class="dw-ey">27 November 2025 · Contact Point 4 · Commissioner McGrath, first of six approaches</div><div class="dw-bo"><p>The three European-level consequences named in this submission — infringement proceedings under Article 2 TEU; an Article 228 TFEU filing with the European Ombudsman; and CJEU parallel filings on Member State failure grounds — were warnings in November 2025. They are live instruments in 2026. Commissioner McGrath has received six direct approaches as Commissioner and has not replied substantively to any of them.</p></div></div></td></tr>
+<tr class="dwr" id="dCP4"><td class="dwc" colspan="4"><div class="dwi"><div class="dw-ey">27 November 2025 · Contact Point 4 · Commissioner McGrath, first of six approaches</div><div class="dw-bo"><p>The three European-level consequences named in this submission — infringement proceedings under Article 2 TEU; an Article 228 TFEU filing with the European Ombudsman; and CJEU parallel filings on Member State failure grounds — were warnings in November 2025. As at December 2026 none is on foot: the European Ombudsman route awaits confirmation of scope, and any CJEU question is reserved. Commissioner McGrath has received six direct approaches as Commissioner and has not replied substantively to any of them.</p></div></div></td></tr>
 <tr class="tlr new-r" onclick="T('dMcE')"><td class="tdc"><span class="tdm">Nov. 2025</span><span class="tds new">Ministerial merger</span></td><td class="tc"><div class="tev"><strong>Helen McEntee TD appointed Minister for Foreign Affairs and Minister for Defence.</strong> A single Minister now holds both halves of the DFA–DOD dual-use conflux, ahead of Ireland's EU Council Presidency from 1st July 2026.<div class="exp">Read commentary</div></div></td><td class="tc"><div class="teu">Reg. 2021/821; Art. 4(3) TEU sincere cooperation engaged at portfolio level. DFA (originating custodian and holder of the regime memberships and consultation input role) and DOD (OEP, adjacent) now within a single ministerial portfolio.</div></td><td class="tc"><div class="tma">The merger concentrates — rather than resolves — the obligation. The McEntee Foreclosure followed ten weeks later.</div></td></tr>
 <tr class="dwr" id="dMcE"><td class="dwc" colspan="4"><div class="dwi"><div class="dw-ey">November 2025 · McEntee Merger · FA + Defence under one Minister</div><div class="dw-bo"><p>Helen McEntee TD's appointment restores a ministerial configuration linking the two departments most directly engaged by the dual-use governance gap. A single Minister now has the institutional capacity to resolve both halves of the DFA–DOD dual-use conflux from a single desk. That capacity has not, as of this document, been exercised toward resolution. It has been exercised once, in the form of a foreclosure.</p></div></div></td></tr>
 <tr class="tlr" onclick="T('dCP5')"><td class="tdc"><span class="tdm">12 Dec. 2025</span><span class="tds cp"><span class="pip"></span>Contact Point 5</span></td><td class="tc"><div class="tev"><strong>Determination of Petition.</strong> To: Clerk of the Dáil (Mr. Finnegan). CC: Commissioners McGrath and Šefčovič, Minister McEntee, JCEUA, IIEA, ECJ Registry. ECHR Arts. 6 &amp; 13 invoked. <strong>Tort of conversion formally named</strong> (26Kg, twenty years). Option B: defend judicial review.<div class="exp">Read commentary</div></div></td><td class="tc"><div class="teu">ECHR Arts. 6, 13; Art. 47 CFR (effective remedy); Art. 40.3 Bunreacht (good administration, right of access); tort of conversion (strict liability); judicial review as live alternative.</div></td><td class="tc"><div class="tma">The Committee was copied on the characterisation of the oversight failure as 'an independent dereliction.' No response was received.</div></td></tr>
@@ -1993,7 +1998,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tr class="tlr piv-r" onclick="T('dPIV')"><td class="tdc"><span class="tdm">3 Mar. 2026</span><span class="tds piv">◈ Pivot</span></td><td class="tc"><div class="tev"><strong>Letter to Mr. Ivan Farmer, Clerk, JCEUA.</strong> The consolidating instrument. Placed the full seven-contact-point record before the Committee. Requested Option A: <em>a determination.</em> Followed on 7 March by the full structured review.<div class="exp">Read commentary</div></div></td><td class="tc"><div class="teu">Structural vacancy named: a matter with clear EU-law dimensions and no parliamentary home. All five foundational EU-law obligations restated with full citation. Art. 40.3 Bunreacht and Art. 47 CFR as the minimum domestic and EU-level standards respectively. (Art. 41 CFR is addressed to EU institutions only.)</div></td><td class="tc"><div class="tma pn">This landing page is the continuation and public expression of that pivot. Any institution that reads this document is reading a formal instrument that has placed them in the institutional status register above.</div></td></tr>
 <tr class="dwr" id="dPIV"><td class="dwc" colspan="4"><div class="dwi"><div class="dw-ey">3 March 2026 · Pivot · the consolidating instrument</div><div class="dw-bo"><p>The letter of 3rd March 2026 placed the full seven-contact-point history before the Clerk in a single consolidated document and requested — without ambiguity — a determination. The full structured review followed on 7th March. It restated all five foundational EU-law obligations with full treaty and regulatory citation and named the structural vacancy: a submission with clear EU-law dimensions that had found no parliamentary home across seven committees.</p><p><strong>The present landing page is the public expression and continuation of that pivot.</strong> It does not resolve the loop. It makes the loop fully visible — including to any institutional actor who encounters it in the course of performing the very function it describes.</p></div></div></td></tr>
 </tbody></table>
-<div class="sec-label" style="margin-top:40px">Timeline extension · instruments filed · conformed to IN v18k2</div>
+<div class="sec-label" style="margin-top:40px">Timeline extension · instruments filed · conformed to IN v20.3</div>
 <h2 class="sec-h2" style="font-size:22px">The Record <em>Extended</em></h2>
 <p class="sec-sub">Datums added by record correction and by instruments filed between March and October 2026. Each row is independently documented; the master timeline above is unchanged.</p>
 <table class="tlt"><thead><tr><th>Date</th><th>Event</th><th>Significance</th></tr></thead><tbody>
@@ -2012,7 +2017,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tr class="tlr"><td class="tdc"><span class="tdm">7–10 Jul. 2026</span></td><td class="tc"><div class="tev">JCFAT decision and s.92 letter (9 Jul.) · <strong>DFA telephone refusal and DETE reception contrast</strong> (10 Jul.).</div></td><td class="tc"><div class="teu">Privilege, not precedent; the pattern of non-response in a single day.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
 <tr class="tlr new-r"><td class="tdc"><span class="tdm">10 Sep. 2026</span><span class="tds new">s.13 + Art. 26(4)</span></td><td class="tc"><div class="tev"><strong>Act s.13 request filed</strong> (DETE-MBURK-02755-2026); Article 26(4) evaluation window opens.</div></td><td class="tc"><div class="teu">The first formal invocation of the statutory determination mechanism; the licensing authority is presented with the corpus.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
 <tr class="tlr"><td class="tdc"><span class="tdm">13 Sep. 2026</span></td><td class="tc"><div class="tev">Letter to SG DFA (Mr Hackett), copied to DETE and DoD Secretaries General and the Ombudsman.</div></td><td class="tc"><div class="teu">Which office holds the determination function? No reply recorded. Ten emails to SG Taoiseach (Mr Callinan) since 18 Jun. 2025: zero replies.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
-<tr class="tlr piv-r"><td class="tdc"><span class="tdm">1 Oct. 2026</span><span class="tds piv">◈ Midpoint</span></td><td class="tc"><div class="tev">Presidency midpoint passed.</div></td><td class="tc"><div class="teu">Ample opportunity existed within the Presidency period to review the Formal Complaint, identify the competent authority, and initiate a determination. None has been taken.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
+<tr class="tlr piv-r"><td class="tdc"><span class="tdm">1 Oct. 2026</span><span class="tds piv">◈ Midpoint</span></td><td class="tc"><div class="tev">Presidency midpoint passed.</div></td><td class="tc"><div class="teu">No determination was recorded in the first half of the Presidency period.</div></td><td class="tc"><div class="tma nt">—</div></td></tr><tr class="tlr"><td class="tdc"><span class="tdm">13 Dec. 2026</span></td><td class="tc"><div class="tev">Tairiscint Mheinhart v20.4 issued (clock times removed from the 4–5 February correspondence).</div></td><td class="tc"><div class="teu">The Saisine is re-based on the statement of record; the Presidency is stated as context, not as a source of legal duty.</div></td><td class="tc"><div class="tma nt">—</div></td></tr><tr class="tlr"><td class="tdc"><span class="tdm">20 Dec. 2026</span></td><td class="tc"><div class="tev">Interregnum Nullificans v20.3 issued: statement of record, facts and dates only.</div></td><td class="tc"><div class="teu">This page is conformed to it.</div></td><td class="tc"><div class="tma nt">—</div></td></tr><tr class="tlr piv-r"><td class="tdc"><span class="tdm">31 Dec. 2026</span><span class="tds piv">◈ Term ends</span></td><td class="tc"><div class="tev">Irish Presidency term ends; Lithuania assumes the Presidency on 1 Jan. 2027.</div></td><td class="tc"><div class="teu">The record carries forward unchanged: no determination recorded; Article 26(4) window open to 10 Sep. 2028.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
 <tr class="tlr"><td class="tdc"><span class="tdm">7–15 Oct. 2026</span></td><td class="tc"><div class="tev">S-2026-0018-FA&amp;T leave lapses (7 Oct.) · IN v18k2 (11 Oct.) · Commission dual-use consultation closes (15 Oct.).</div></td><td class="tc"><div class="teu">The Order 84 extension analysis begins; the record is filed within the evaluation window.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
 <tr class="tlr"><td class="tdc"><span class="tdm">13 Apr. 2026</span></td><td class="tc"><div class="tev"><strong>Governance Gap paper lodged</strong> with the Committee of Public Accounts.</div></td><td class="tc"><div class="teu">Core question: the measurable cost of the systematic absence of O.R. across health, transport, housing, revenue, social protection, emergency planning — ~287 public bodies under the C&AG remit.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
 <tr class="tlr piv-r"><td class="tdc"><span class="tdm">23 Apr. 2026</span><span class="tds piv">◈ First affirmative act</span></td><td class="tc"><div class="tev"><strong>PAC deliberates</strong> — letter to the DCC&S Secretary General; commitment to publish the response.</div></td><td class="tc"><div class="teu">The first affirmative act in the record's history. The publication commitment is recorded in the Committee's letter of 28 May 2026.</div></td><td class="tc"><div class="tma nt">—</div></td></tr>
@@ -2035,7 +2040,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="svc"><div class="sv-n">§ 4 · Charter Rights</div><div class="sv-ti">Article 47 CFR — Effective Remedy; Art. 40.3 Bunreacht — Good Administration</div><div class="sv-bo">Article 41 CFR is addressed solely to the institutions, bodies, offices and agencies of the EU (<em>Cicala</em> C-482/10; <em>YS and Others</em> C-141/12 &amp; C-372/12; <em>PI</em> C-230/18; <em>Hungeod</em> C-496/18 &amp; C-497/18); it does not bind Irish national bodies directly. The primary domestic anchor is Article 40.3 Bunreacht na hÉireann and the <em>O'Keeffe</em> line: the duty to handle affairs impartially and within a reasonable time, and the right of access to one's file, are independently grounded there. At EU level, the deletion of JCEUA correspondence following JCEUA-I-57 directly engages Article 47 CFR (right to an effective remedy) where access to EU-level proceedings is foreclosed. Article 47 CFR guarantees an effective remedy. The Nullification Loop forecloses the effective remedy Article 47 requires. <strong>These rights are not contingent on the success of the underlying claim.</strong></div></div>
 <div class="svc"><div class="sv-n">§ 5 · Single Market</div><div class="sv-ti">Windsor Framework &amp; Single Market Integrity</div><div class="sv-bo">Northern Ireland is partially subject to EU customs law under the Windsor Framework. An O.R. governance gap affecting cross-jurisdictional emergency planning and resource allocation — formally submitted to the NIO, the Scottish-Irish Bilateral Taskforce, and two European Commissioners — is not a domestic Irish governance matter. It is a Single Market parity concern.</div></div>
 <div class="svc"><div class="sv-n">§ 6 · Data Sovereignty</div><div class="sv-ti">EU-US Data Privacy Framework</div><div class="sv-bo">Ireland holds the position of lead GDPR supervisory authority for the world's largest data-processing entities. That supervisory role presupposes demonstrable analytical capacity. Without the O.R. corpus having been evaluated and either integrated or formally rejected, Ireland's claim to exercise effective data sovereignty is procedurally incomplete. Sovereignty exercised without demonstrable analytical capacity is sovereignty as assertion — not sovereignty in substance.</div></div>
-<div class="svc wide"><div class="sv-n" style="color:var(--citron);opacity:.8;">§ 7 · Structural Deadline</div><div class="sv-ti" style="color:var(--citron);">EU Council Presidency — 1st July 2026</div><div class="sv-bo">Ireland assumed the Presidency on 1st July 2026; the midpoint passed on 1st October 2026. The Presidency requires Ireland to act as an honest broker across all Council formations — including those engaged with dual-use, defence, and digital regulation — while simultaneously carrying an active ethics complaint that documents its own breach of Treaty obligations in areas within those formations' functional responsibilities. The Presidency budget stands at €293m+ against a 2013 baseline of ~€50m. <strong>The legal question is precise:</strong> can a Member State lawfully hold the Council Presidency while suppressing an ethics complaint that documents its own breach of Treaty obligations in areas within the Presidency's functional responsibilities? Ample opportunity existed within the Presidency period to review the Formal Complaint, identify the competent authority, and initiate a determination. None has been taken.</div></div>
+<div class="svc wide"><div class="sv-n" style="color:var(--citron);opacity:.8;">§ 7 · Structural Deadline</div><div class="sv-ti" style="color:var(--citron);">EU Council Presidency — 1st July to 31st December 2026</div><div class="sv-bo">Ireland held the Presidency from 1st July to 31st December 2026; Lithuania assumes it on 1st January 2027. The Presidency requires Ireland to act as an honest broker across all Council formations — including those engaged with dual-use, defence, and digital regulation — while simultaneously carrying an active ethics complaint that documents its own breach of Treaty obligations in areas within those formations' functional responsibilities. The Presidency budget stands at €293m+ against a 2013 baseline of ~€50m. <strong>The legal question is precise:</strong> can a Member State lawfully hold the Council Presidency while suppressing an ethics complaint that documents its own breach of Treaty obligations in areas within the Presidency's functional responsibilities? No determination was recorded within the Presidency period.</div></div>
 </div>
 </section><section class="ds">
 <div class="sec-label">Memorandum · A Short Note to Government</div>
@@ -2044,15 +2049,14 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="m-ey">Memorandum · Joint Committee on European Union Affairs · October 2026</div>
 <div class="m-bo">
 <p>The seven JCEUA contact points documented in this submission share a single characteristic: <strong>none received a statutory account of inapplicability.</strong> Each received either silence, a procedural declination, or — in the case of JCEUA-I-57 — a deletion. The structured presentation of this record is not an escalation. It is a consequence.</p>
-<p>The structural vacancy — a matter with clear EU-law dimensions and no parliamentary home — is the condition the JCEUA's remit exists to remedy. The Committee declined to remedy it in October 2025; the SSCEUST refused it in March 2026 without statutory basis. The record of those declinations is now before European institutions. The Ombudsman holds an active complaint — 195 days old at 11 October 2026 against a nominal twelve-week response time. High Court proceedings are reserved under Order 84 RSC, none on foot; the S-2026-0018-FA&amp;T leave lapsed on 7 October 2026. The CJEU route is contingent on an Art. 267 reference. Ireland has held the Council Presidency since 1st July 2026; the midpoint passed on 1st October. The <em>Qualifying Submissions (Duty to Determine) Bill 2026</em> is in the public domain.</p>
+<p>The structural vacancy — a matter with clear EU-law dimensions and no parliamentary home — is the condition the JCEUA's remit exists to remedy. The Committee declined to remedy it in October 2025; the SSCEUST refused it in March 2026 without statutory basis. The record of those declinations is now before European institutions. The Office of the Ombudsman closed complaint OMB-260331-CSD014 on 29 October 2026 (reiterated 5 November 2026). High Court proceedings are reserved under Order 84 RSC, none on foot; the S-2026-0018-FA&amp;T leave lapsed on 7 October 2026. The CJEU route is contingent on an Art. 267 reference. Ireland's Council Presidency runs from 1st July to 31st December 2026. The <em>Qualifying Submissions (Duty to Determine) Bill 2026</em> is in the public domain.</p>
 <p>A determination remains available. It does not require the Committee to vindicate the submission. It requires the Committee to engage with it — to produce, for the first time, a reasoned written decision on whether the matter falls within its mandate. That is a considerably more modest demand than the record's duration might suggest. Article 40.3 Bunreacht na hÉireann and the duty of good administration set the floor; the Committee has the standing to meet it. (Article 41 CFR is addressed to EU institutions only and does not bind Oireachtas committees directly.)</p>
 <p>The matter has waited twenty years for a determination. The institutional consequences of its continued absence are no longer prospective. They are active. They are listed — with their statuses, without editorial mediation — in the institutional register at the head of this document.</p>
 </div>
 <div class="m-final">The request remains what it has always been: a determination.</div>
 </div>
 </section>
-<div class="part-divider" id="part-iii-live"><div class="part-divider-label">Part III</div><div class="part-divider-title">Live Record · Sections IX–XI</div><div class="part-divider-sub">Active Record · Questions Before the Record · Operational Resilience</div></div><section class="ds" id="active-record"><span class="bookmark-url">#active-record · dr-bosch.github.io/post-hoc/report#active-record</span>
-<div class="sec-label">Section IX · #active-record · as at June 2026</div>
+<div class="part-divider" id="part-iii-live"><div class="part-divider-label">Part III</div><div class="part-divider-title">Live Record · Sections IX–XI</div><div class="part-divider-sub">Active Record · Questions Before the Record · Operational Resilience</div></div><section class="ds" id="active-record"><div class="sec-label">Section IX · as at June 2026</div>
 <h2 class="sec-h2">The Active <em>Record</em></h2>
 <p class="sec-sub">Current live status of each escalation track. This table is the record the Post Hoc Report does not argue from — it describes.</p>
 <table class="report-table">
@@ -2060,10 +2064,10 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tbody>
 <tr class="col-co"><td>McEntee Foreclosure<br/>DOD-MO-01201-2025</td><td>Primary certiorari target. Three irrationality grounds under <em>O'Keeffe.</em> <em>Meadows</em> applies on reasons failure.</td><td>The last substantive ministerial contact. Its irrationality on three independent grounds makes it the strongest single target for judicial review. The unanswered rebuttal of 3 June 2025 is the evidentiary pivot.</td></tr>
 <tr class="col-sa"><td>High Court<br/>Judicial Review / Mandamus</td><td>Reserved under Order 84 RSC. No proceedings on foot; S-2026-0018-FA&amp;T leave lapsed 7 Oct 2026.</td><td>Primary application: certiorari of McEntee Foreclosure; mandamus against DETE (s.13) and the Taoiseach — the third limb of the No-Interregnum Axiom recast as reserved, to be preceded by a letter. Three Art. 40.3 grounds independently available; the Foreclosure (4 Feb) and the Gunn letter (24 Feb) require extension of time; Protective Costs Order (Dunne) at leave stage.</td></tr>
-<tr class="col-ci"><td>European Ombudsman<br/>OMB-260331-CSD014</td><td>Active complaint — 195 days at 11 Oct 2026 against a nominal 12-week response time. Eight charges under s.4(2)(b)(i)–(vii) and s.1(1). Section 7 demand for DFA internal file.</td><td>Section 7 powers will extract the routing and suppression records of the 2009 presentation. The charge sheet is restated in the conformed frame; the retired DFA-as-CA framing is withdrawn. The file is under statutory exposure.</td></tr>
+<tr class="col-ci"><td>Ombudsman (Ireland)<br/>OMB-260331-CSD014</td><td>Closed by the Office on 29 Oct 2026 (reiterated 5 Nov 2026); window to 29 Jan 2027, counsel to advise. Eight charges under s.4(2)(b)(i)–(vii) and s.1(1). Section 7 demand for DFA internal file.</td><td>Section 7 powers will extract the routing and suppression records of the 2009 presentation. The charge sheet is restated in the conformed frame; the retired DFA-as-CA framing is withdrawn. The file is under statutory exposure.</td></tr>
 <tr class="col-dr"><td>PETI Petition<br/>Article 227 TFEU</td><td>Pending. Full record submitted.</td><td>Admission triggers mandatory Commission response. Early engagement at coordinator level shapes whether the petition is processed as a technical compliance matter or a rule-of-law referral under Art. 2 TEU.</td></tr>
 <tr class="col-gp"><td>CJEU<br/>Parallel Filing</td><td>Contingent. Art. 47 CFR; Arts. 2 and 4(3) TEU; Art. 40.3 Bunreacht (domestic anchor); Reg. 2021/821. (Art. 41 CFR is addressed to EU institutions only.)</td><td>An Art. 267 TFEU reference can be made only by a national court; direct access (Arts. 259, 263, 265) has been reviewed and is not realistically available to the applicant. The independent EU-level route is Art. 258 TFEU — on which the applicant has no standing to compel.</td></tr>
-<tr class="col-ab"><td>Commissioner McGrath</td><td>Five contacts as Commissioner (November 2025 – April 2026); six direct approaches in total. First notified as TD, March 2020.</td><td>The Commissioner for Rule of Law is the non-responding addressee of the rule-of-law complaint originating from his own member state. That convergence — of origin, portfolio, foreknowledge, and silence — is before the European Ombudsman simultaneously.</td></tr>
+<tr class="col-ab"><td>Commissioner McGrath</td><td>Five contacts as Commissioner (November 2025 – April 2026); six direct approaches in total. First notified as TD, March 2020.</td><td>The Commissioner for Rule of Law is the non-responding addressee of the rule-of-law complaint originating from his own member state. That convergence — of origin, portfolio, foreknowledge, and silence — is part of the record.</td></tr>
 <tr class="col-ab"><td>JCHAM<br/>Justice, Home Affairs and Migration</td><td>Four items acknowledged, Sept. 2025 – Mar. 2026 (R2025 0106, 0221, 0229; R2026 0068). Two items not recorded as acknowledged.</td><td>No determination and no referral to a competent body is recorded. Added as a recipient of the Operational Resilience paper (Section XI) alongside the JCEUA.</td></tr>
 <tr class="col-sa"><td>DETE<br/>Act s.13 request</td><td>DETE-MBURK-02755-2026, filed 10 September 2026. Response pending.</td><td>The first formal invocation of the statutory determination mechanism. DETE's response — or failure to respond — is the first clearly attributable act of the licensing authority. A written "not controlled" ends the determination theory.</td></tr>
 <tr class="col-co"><td>SSCEUST</td><td>SSCEUST-I-2026-074 refused, 12 March 2026.</td><td>Refused by the Secretariat without committee vote, Standing Order or statutory basis. Status evasion, not a determination.</td></tr>
@@ -2072,7 +2076,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <tr class="col-sa"><td>PAC<br/>S-2026-0307</td><td>Stage 3 escalation. 159 days since the May 29th clarification; 86 since the August 10th formal demand.</td><td>The record's first affirmative act (April 23rd, 2026) was followed by mischaracterisation, a routing error to DCC&S, and non-publication of the committed response. The demand: determine remit engagement; if engaged, initiate scrutiny (DPER primary, DETE secondary, Taoiseach tertiary); if not, identify the competent body. OR v10 filed concurrently.</td></tr>
 </tbody>
 </table>
-<div class="sec-label" style="margin-top:24px">Figure 2 · PAC Protocol Workflow · three-track escalation</div>
+<div class="sec-label" style="margin-top:24px">PAC protocol workflow</div>
 <p class="sec-sub" style="max-width:880px;margin-bottom:14px">The PAC story in one view. <strong>April 13th, 2026</strong> — the Governance Gap paper ("Operations Research, Public Accountability, and the Case for a Government Analytical Service in Ireland") is lodged with the Committee: the measurable cost of the systematic absence of O.R. across health, transport, housing, revenue, social protection, and emergency planning — within the jurisdiction of ~287 public bodies under the Comptroller and Auditor General. <strong>23 April</strong> — the record's first affirmative act: deliberation, a referral to the DCC&S Secretary General, and a commitment to publish the response. <strong>28–29 May</strong> — the characterisation is compressed to EU-directive-transposition delays and the routing lands at a department holding no cross-departmental oversight function; the clarifications go unanswered. <strong>10 August</strong> — the Stage 2 formal demand: determine, or identify the body that can; 86 days unanswered. <strong>4 November</strong> — the Stage 3 escalation: the demand restated, the routing corrected (DPER primary · DETE secondary · Taoiseach tertiary), the publication commitment requisitioned, and the State Operational Resilience paper (OR v10) filed concurrently. The workflow below maps where each track stands.</p>
 <div class="pac-flow">
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px;margin:2px 0 14px;">
@@ -2128,7 +2132,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="pac-arrow">↓</div>
 <div class="pac-node n-eu">Commissioner McGrath<span class="pac-sub">Six approaches · no reply</span></div>
 <div class="pac-arrow">↓</div>
-<div class="pac-node n-eu">European Ombudsman<span class="pac-sub">Art. 228 in preparation</span></div>
+<div class="pac-node n-eu">European Ombudsman<span class="pac-sub">Scope unconfirmed · not pursued</span></div>
 <div class="pac-arrow">↓</div>
 <div class="pac-node n-eu">PETI · Art. 227 TFEU<span class="pac-sub">Admissibility pending</span></div>
 </div>
@@ -2138,12 +2142,11 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="pac-center"><div class="pac-arrow">↓</div></div>
 <div class="pac-center"><div class="pac-node n-outcome" style="min-width:260px;background:rgba(56,200,120,.09);border-color:rgba(56,200,120,.4);">O.R. determination<span class="pac-sub">Government Analytical Service</span></div></div>
 </div>
-</section><section class="ds" id="three-questions"><span class="bookmark-url">#three-questions · dr-bosch.github.io/post-hoc/report#three-questions</span>
-<div class="sec-label">Section X · #three-questions · closing formulation</div>
+</section><section class="ds" id="three-questions"><div class="sec-label">Section X · closing formulation</div>
 <h2 class="sec-h2">The Questions Before <em>the Record</em></h2>
 <p class="sec-sub">The record before EU institutional recipients is not whether this record exists. It does. It is publicly indexed at dr-bosch.github.io/nullification-loops, available in fourteen EU languages.</p>
 <div class="questions-block">
-<div class="q-eyebrow">The three open questions · OMB-260331-CSD014 · PETI Art. 227 TFEU</div>
+<div class="q-eyebrow">The three open questions</div>
 <div class="q-item">
 <div class="q-num">I</div>
 <div class="q-body">The licensing authority under EU Regulation 2021/821 was not presented with the O.R. corpus until the Control of Exports Act 2023 s.13 request of 10 September 2026 — twenty years during which the consultee and security nodes held it without reporting. Is this, within the Article 26(4) evaluation window of Regulation 2021/821 (opened 10 September 2026), a compliance question requiring assessment?</div>
@@ -2154,14 +2157,13 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="q-item">
 <div class="q-num">III</div>
-<div class="q-body">Ireland has held the Council Presidency since July 1st, 2026, chairing proceedings on dual-use technology controls — the precise domain in which the compliance failure is located. <strong>Can a Member State lawfully hold the Council Presidency while suppressing an ethics complaint that documents its own breach of Treaty obligations in areas within that Presidency's functional responsibilities?</strong></div>
+<div class="q-body">Ireland holds the Council Presidency from July 1st to December 31st, 2026, chairing proceedings on dual-use technology controls — the precise domain in which the compliance failure is located. <strong>Can a Member State lawfully hold the Council Presidency while suppressing an ethics complaint that documents its own breach of Treaty obligations in areas within that Presidency's functional responsibilities?</strong></div>
 </div>
-<div class="q-variable">The Presidency midpoint passed on October 1st, 2026. The variable that remains is whether these questions are answered during the Presidency — or after it.</div>
+<div class="q-variable">The Presidency term ends on December 31st, 2026. The variable that remains is whether these questions are answered after it — under the Lithuanian and Greek Presidencies, and within the Article 26(4) window to September 10th, 2028.</div>
 <div class="q-close-irish">Is sa Oireachtas atá cumhacht reachtaíochta an Stáit uile agus go heisiatach dílsithe:<br/>ní bheídh ag aon chomhlacht eile cumhacht dlíthe a dhéanamh don Stáit.<br/><em>Bunreacht na hÉireann, Airteagal 15.2.1°</em></div>
 <div class="q-close-ref" style="margin-top:12px;font-style:italic;color:var(--parchment-faint);opacity:.5;font-family:'EB Garamond',serif;font-size:13px;">Tá an taifead seo fós oscailte. Tiocfaidh a chinneadh ina am.</div>
 </div>
-</section><section class="ds" id="resilience"><span class="bookmark-url">#resilience · dr-bosch.github.io/post-hoc/report#resilience</span>
-<div class="sec-label">Section XI · #resilience · as at October 2026</div>
+</section><section class="ds" id="resilience"><div class="sec-label">Section XI · as at October 2026</div>
 <h2 class="sec-h2">Operational <em>Resilience</em></h2>
 <p class="sec-sub">Three domestic infrastructure cases from 2026, read through the gap this record describes. Drawn from the paper <em>State Operational Resilience</em> (v8.1, Nov. 2nd, 2026); OR v10 (Nov. 2026) transmitted concurrently with the PAC Stage 3 escalation of 4 November 2026.</p>
 <div class="sal"><p>Sections I–X concern one function that was never exercised: a determination on submitted Operations Research material. The paper summarised here puts the same question to the present. It takes three live cases and asks <strong>which office models how water, health and transport interact under stress.</strong> It alleges no fault, names no individual, and makes no causal claim linking any correspondence to any operational outcome. It asks five questions answerable yes or no.</p></div>
@@ -2174,7 +2176,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="hyp-convergence"><strong>The structural finding.</strong> No individual failure produces these outcomes. Each body acted within the authority it held, and no body was responsible for the system-level question. Stage-gate analysis, real-options analysis and earned-value management each require one body to hold the master problem. The record does not disclose that any body holds it. The convergence with this record is the sixth discourse cluster — abandonment-without-referral — at national scale: nobody plans these outcomes, and no office is responsible for them.</div>
 <div class="questions-block">
-<div class="q-eyebrow">Five questions answerable yes or no · a written response would settle the record</div>
+<div class="q-eyebrow">Five questions answerable yes or no</div>
 <div class="q-item"><div class="q-num">1</div><div class="q-body">Does the Department of Housing, Local Government and Heritage hold, or have access to, a <strong>standing model</strong> of how housing delivery interacts with water supply, grid connection, transport and essential service capacity?</div></div>
 <div class="q-item"><div class="q-num">2</div><div class="q-body">Does Uisce Éireann’s forward planning for the Shannon Pipeline and the Water for Growth Programme incorporate a model of how <strong>data-centre water demand and the housing programme jointly</strong> affect the Dublin supply position over the decade to 2034?</div></div>
 <div class="q-item"><div class="q-num">3</div><div class="q-body">Does the Department of Health hold a standing model of how the National Children’s Hospital’s opening timeline affects system-wide bed capacity, and was <strong>stage-gate analysis</strong> applied before each major commitment decision?</div></div>
@@ -2184,8 +2186,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="pivot"><div class="piv-ey">Why restated to the JCHAM and the JCEUA</div><div class="piv-ti">Prior contacts, in synthesis</div><div class="piv-bo">Both Committees have received this material before; the contacts are recorded in the Ombudsman complaint (OMB-260331-CSD014) and in the submission to the European Commission’s public consultation on dual-use goods (DG TRADE). The JCHAM has acknowledged <strong>four items</strong> between September 2025 and March 2026, none with a determination or referral, and two further items are not recorded as acknowledged. The paper restates the position for three reasons: it asks questions of fact rather than of method or remit; it lets each Committee answer without first ruling on remit, since <strong>“not held” or “held elsewhere” settles the record</strong> as fully as “yes”; and it sets the whole position out in one document. It is a statement of where the matter stands, not a finding about any office-holder.</div></div>
 </section>
-<div class="part-divider" id="part-iv-foundation"><div class="part-divider-label">Part IV</div><div class="part-divider-title">Foundation · Sections XII–XIV</div><div class="part-divider-sub">The Duty to Determine · The No-Interregnum Axiom · The COMPET Choke-Points</div></div><section class="ds" id="duty-to-determine"><span class="bookmark-url">#duty-to-determine · dr-bosch.github.io/post-hoc/report#duty-to-determine</span>
-<div class="sec-label">Section XII · #duty-to-determine · the legislative foundation</div>
+<div class="part-divider" id="part-iv-foundation"><div class="part-divider-label">Part IV</div><div class="part-divider-title">Foundation · Sections XII–XIV</div><div class="part-divider-sub">The Duty to Determine · The No-Interregnum Axiom · The COMPET Choke-Points</div></div><section class="ds" id="duty-to-determine"><div class="sec-label">Section XII · the legislative foundation</div>
 <h2 class="sec-h2">The Duty to <em>Determine</em></h2>
 <p class="sec-sub">The Qualifying Submissions (Duty to Determine) Bill 2026 is in the public domain. Its maxim is the foundation the twenty-year record lacks: every lawful administrative process must have a lawful terminus.</p>
 <div class="sal">
@@ -2210,8 +2211,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-txt">A further register sits beneath all six: <strong>status evasion</strong> — a body declining to confirm whether it is a reviewable agency at all, prior to, and more fundamental than, a jurisdictional disclaimer on the merits. The SSCEUST refusal of 12 March 2026 (without committee vote, Standing Order, or statutory basis) is the standing instance on this record.</div>
 </div>
 <a class="back-to-map" href="#part-iv-foundation">Part IV</a>
-</section><section class="ds" id="no-interregnum-axiom"><span class="bookmark-url">#no-interregnum-axiom · dr-bosch.github.io/post-hoc/report#no-interregnum-axiom</span>
-<div class="sec-label">Section XIII · #no-interregnum-axiom · constitutional foundation</div>
+</section><section class="ds" id="no-interregnum-axiom"><div class="sec-label">Section XIII · constitutional foundation</div>
 <h2 class="sec-h2">The No-Interregnum <em>Axiom</em></h2>
 <p class="sec-sub">The axiom the interregnum violates. An obligation crystallised in respect of a public function is not extinguished, interrupted, or suspended by any change of officeholder, transfer of function, or restructuring of portfolio.</p>
 <div class="inset">
@@ -2235,8 +2235,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <div class="inset-txt">Three undertakings converge on the same act — a report to the Minister's Office that was never produced: <strong>King</strong> (18 November 2008, the Taoiseach's office), <strong>O'Leary</strong> (29 January 2009, in writing), <strong>Martin</strong> (25 September 2009, in person). Vicarious State Responsibility is not a theory of blame diffusion; it is the doctrine that the State answers for the acts of every node through which the matter passed. The axiom names the continuity; the Bill names the terminus.</div>
 </div>
 <a class="back-to-map" href="#part-iv-foundation">Part IV</a>
-</section><section class="ds" id="choke-points"><span class="bookmark-url">#choke-points · dr-bosch.github.io/post-hoc/report#choke-points</span>
-<div class="sec-label">Section XIV · #choke-points · procedural articulation</div>
+</section><section class="ds" id="choke-points"><div class="sec-label">Section XIV · procedural articulation</div>
 <h2 class="sec-h2">The COMPET-Track <em>Choke-Points</em></h2>
 <p class="sec-sub">Six roles on the COMPET track, notified to the Council on 27 May 2026. Each is a gate at which the dossier can be advanced, contained, or made visible. The table is procedural articulation, not accusation.</p>
 <table class="report-table">
@@ -2255,9 +2254,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <a class="back-to-map" href="#part-iv-foundation">Part IV</a>
 </section>
-<section class="ds" id="tweet-thread">
-<div class="sec-label">Tweet thread · 28 entries · one per argument step</div>
-<h2 class="sec-h2">Dissemination <em>Thread</em></h2>
+<section class="ds" id="tweet-thread"><details class="fold" id="tweet-fold"><summary><span class="fold-label">Tweet thread</span><span class="fold-title">Dissemination Thread</span><span class="fold-hint">expand</span></summary>
 <p class="sec-sub">Each tweet corresponds to one step in the argument chain. Each bookmark URL points directly to the full description. The thread is designed to be posted sequentially or used as standalone entries. Character counts are approximate — the URL is included in the count.</p>
 <div class="tt-grid">
 <div class="tt-item">
@@ -2362,7 +2359,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="tt-item">
 <div class="tt-header"><span class="tt-num">21 / 28</span><a class="tt-anchor" href="#presidency">#presidency</a></div>
-<div class="tt-text">Ireland assumed the EU Council Presidency on July 1st, 2026 — chairing dual-use technology control proceedings with a twenty-year non-determination record on file. The Article 26(4) evaluation window of Reg. 2021/821 opened on September 10th, 2026: within the Presidency. The compliance record is available to the evaluation at technical desk level, insulated from domestic filtering. The Presidency midpoint passed on October 1st, 2026. The structural paradox is absolute.</div>
+<div class="tt-text">Ireland assumed the EU Council Presidency on July 1st, 2026 — chairing dual-use technology control proceedings with a twenty-year non-determination record on file. The Article 26(4) evaluation window of Reg. 2021/821 opened on September 10th, 2026: within the Presidency. The compliance record is available to the evaluation at technical desk level, insulated from domestic filtering. The Presidency term ends on December 31st, 2026; the evaluation window runs on to September 10th, 2028. The structural paradox is absolute.</div>
 <span class="tt-url">dr-bosch.github.io/post-hoc/report#presidency</span>
 </div>
 <div class="tt-item">
@@ -2421,7 +2418,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 <span class="tt-url">dr-bosch.github.io/post-hoc/report#choke-points</span>
 </div>
 </div><!-- /tt-grid -->
-</section><section class="ds">
+</details></section><section class="ds">
 <div class="sec-label">Bridge summary</div>
 <h2 class="sec-h2">What This <em>Connects</em></h2>
 <div class="bridge-summary">
@@ -2431,7 +2428,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 <div class="bs-col">
 <div class="bs-label">Live instruments</div>
-<div class="bs-body">OMB-260331-CSD014 (Ombudsman) · PETI Art. 227 TFEU · High Court Order 84 RSC · CJEU contingent (Art. 267) · PAC S-2026-0307 · Stage 3 · Council Presidency · midpoint passed October 1st, 2026</div>
+<div class="bs-body">OMB-260331-CSD014 (Ombudsman) · PETI Art. 227 TFEU · High Court Order 84 RSC · CJEU contingent (Art. 267) · PAC S-2026-0307 · Stage 3 · Council Presidency · term ends December 31st, 2026</div>
 </div>
 <div class="bs-col">
 <div class="bs-label">Public repository</div>
@@ -2440,7 +2437,7 @@ body{background:var(--ink);color:var(--parchment);font-family:'Cormorant Garamon
 </div>
 </section><footer class="footer">
 <div class="foot-l">
-    Meinhardt Initiative · Interregnum Nullificans · Post Hoc Report · conformed October–November 2026 · IN v18k2 · Section XI v8.1<br/>
+    Meinhardt Initiative · Interregnum Nullificans · Post Hoc Report · conformed December 2026 · IN v20.3 · Tairiscint v20.4 · Section XI v8.1<br/>
     OMB-260331-CSD014 · PETI Art. 227 TFEU · Order 84 reserved (none on foot) · CJEU contingent on Art. 267 · Act s.13 (DETE-MBURK-02755-2026)<br/>
     Qualifying Submissions (Duty to Determine) Bill 2026 — every lawful administrative process must have a lawful terminus<br/>
     PAC S-2026-0307 · Stage 3 escalation · 159 days unanswered since 29 May 2026<br/>
@@ -2577,8 +2574,26 @@ document.addEventListener('DOMContentLoaded',function(){
 window.addEventListener('load',function(){
   if(!location.hash)return;
   var el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
-  if(el)setTimeout(function(){el.scrollIntoView({block:'start',behavior:'instant'});},200);
+  if(el){var go=function(){el.scrollIntoView({block:'start',behavior:'instant'});};setTimeout(go,200);setTimeout(go,1200);}
 });
+</script>
+<script>
+/* link targets: hash links stay in-page; external and cross-page links open a new tab */
+(function(){
+  var a=document.querySelectorAll('a[href]');
+  for(var i=0;i<a.length;i++){var h=a[i].getAttribute('href');
+    if(h.charAt(0)==='#'){a[i].removeAttribute('target');}
+    else if(/^https?:|^index\.html/.test(h)){a[i].setAttribute('target','_blank');if(!a[i].rel)a[i].rel='noopener';}}
+  /* open any fold that contains (or is) the link target */
+  function openFor(id){if(!id)return;var el=document.getElementById(decodeURIComponent(id));if(!el)return;
+    var d=el.closest('details');while(d){d.open=true;d=d.parentElement&&d.parentElement.closest('details');}
+    if(el.tagName==='SECTION'||el.tagName==='DETAILS'){var inner=el.querySelector('details');if(inner)inner.open=true;}}
+  document.addEventListener('click',function(e){var l=e.target.closest&&e.target.closest('a[href^="#"]');
+    if(l){var id=l.getAttribute('href').slice(1);openFor(id);
+      var t=document.getElementById(id);if(t){setTimeout(function(){t.scrollIntoView({block:'start'});},30);}}});
+  window.addEventListener('hashchange',function(){openFor(location.hash.slice(1));});
+  openFor(location.hash.slice(1));
+})();
 </script>
 </body>
 </html>
